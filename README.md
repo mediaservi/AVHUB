@@ -3,7 +3,7 @@ AVHUB is your assessor for AV projects in an easy, helpful, and handy APP.
 
 ## Icono
 
-Icono de pestaña y de app (noviembre 2026) en el estilo de placa de la familia: placa con degradado negro a morado, filete negro y sombra verde, con la A del play. Ficheros: `assets/logos/avhub-icono.svg`, `assets/logos/avhub-icono-180.png` y `assets/iconos/avhub-192/512/maskable-512.png`.
+Icono de pestaña y de app: el isotipo original de la app, con su color. El icono en estilo de placa de noviembre de 2026 se retiró el 29-11-2026 por decisión de Josep.
 
 ## Logos de la familia
 
