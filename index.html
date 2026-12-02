@@ -200,7 +200,7 @@ canvas#fx{position:fixed;left:0;top:0;width:100%;height:100%;z-index:0;pointer-e
 .push::before{content:"";position:absolute;left:50%;top:50%;width:11px;height:11px;margin:-5.5px 0 0 -5.5px;box-sizing:border-box;border:2px solid #ff2a1f;border-top-color:transparent;border-radius:50%;filter:drop-shadow(0 0 2px #ff2a1f) drop-shadow(0 0 5px rgba(255,42,31,.7))}
 .push::after{content:"";position:absolute;left:50%;top:50%;width:2px;height:7px;margin:-8px 0 0 -1px;border-radius:1px;background:#ff5a4d;box-shadow:0 0 3px #ff2a1f,0 0 6px rgba(255,42,31,.8)}
 /* botón de encendido: apaga del todo ese equipo (y solo ese); no abre su web */
-.push{cursor:pointer}.push:focus-visible{outline:2px solid #9900ff;outline-offset:3px}.push:active{transform:translateY(1px)}
+.push{cursor:pointer;transform:scale(var(--pk,1))}.push:active{transform:scale(var(--pk,1)) translateY(1px)}.push:focus-visible{outline:2px solid #9900ff;outline-offset:3px}
 /* equipo apagado: la luz ambiente sobre el metal no cambia (el frontal se ve igual); solo se apagan las pantallas, los testigos y el botón de entrar.
    Ni el apagado ni el encendido son de golpe: las pantallas se cierran en una línea y los testigos caen uno a uno; al encender, arranque con barra de carga. */
 .unit.off{cursor:default}.unit.off:focus-visible{outline:none}
@@ -551,6 +551,7 @@ try { document.querySelector('[data-aviso]').setAttribute('data-idioma', avLang(
     const margin = innerWidth <= 620 ? 26 : 16;
     const sw = stage.clientWidth, k = Math.min(1, (document.documentElement.clientWidth - 2 * margin) / 900);
     sc.style.transform = `scale(${k})`;
+    sc.style.setProperty('--pk', Math.min(1.7, Math.max(1, .62 / k)).toFixed(2));   /* 02-12-2026 · móvil: el POWER escalado con el rack quedaba en 10 px; se dibuja hasta 1,7 veces más grande */
     sc.style.left = ((sw - 900 * k) / 2) + 'px';
     stage.style.height = (sc.firstElementChild.offsetHeight * k) + 'px';
   }
@@ -583,6 +584,10 @@ try { document.querySelector('[data-aviso]').setAttribute('data-idioma', avLang(
       } };
     p.addEventListener('click', tog); p.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') tog(e); }); });
   units.forEach(u => u.addEventListener('click', e => { if (u.classList.contains('off')) e.preventDefault(); }));
+  /* móvil: un toque a menos de 22 px (en pantalla) del POWER lo pulsa, aunque caiga fuera del botón diminuto, y no abre la app */
+  stage.addEventListener('click', e => { if (!e.isTrusted || e.target.closest('.push')) return; let best = null, bd = 22;
+    document.querySelectorAll('.push').forEach(p => { const r = p.getBoundingClientRect(); if (r.width >= 30) return; const d = Math.hypot(e.clientX - (r.left + r.width / 2), e.clientY - (r.top + r.height / 2)); if (d < bd) { bd = d; best = p; } });
+    if (best) { e.preventDefault(); e.stopPropagation(); best.click(); } }, true);
 
   // testigos y actividad de red: cada uno con su propio reloj, para que nada parpadee a la vez
   let beat = 0;

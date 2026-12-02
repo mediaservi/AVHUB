@@ -53,6 +53,9 @@ Contador de visitas activo, anónimo y sin cookies: la portada y el QR mandan al
 ## Accesos directos (27-11-2026)
 En el pie, junto a «Aviso legal», el enlace **ACCESOS DIRECTOS** abre una ventana con la dirección de la portada (resaltada, «Estás aquí») y la de cada app: SCREENS, SYSTEMS, ADPOSTER, VJSHOW y MSGAME. Cada línea lleva el nombre (abre la app), la dirección entera para leerla o dictarla y un botón COPIAR. En español, inglés o catalán según el navegador; `avhub.mediaservi.com/#accesos` la abre directamente. Probada en TV, ordenador, tablet y móvil vertical y horizontal.
 
+## POWER en el móvil (02-12-2026)
+El rack de la portada es de 900 px y se reduce entero en pantallas pequeñas, así que en un móvil vertical el botón POWER de cada aparato quedaba en 9–10 px. Ahora, cuando el rack se reduce, el POWER se dibuja hasta 1,7 veces más grande (15–17 px en pantalla) y un toque a menos de 22 px de su centro lo pulsa sin abrir la app de esa fila. En ordenador y TV no cambia nada.
+
 ## BRIAN (27-11-2026)
 Iconos de BRIAN, el cerebro de cálculo del panel AVHUB ADMIN: `assets/iconos/brian-512/192/180/64.png`, `brian-cab-96.png` (cabecera) y `assets/brian/brian-logo.png`.
 
