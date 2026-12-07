@@ -1,0 +1,927 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8"><meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate"><meta http-equiv="Pragma" content="no-cache"><meta http-equiv="Expires" content="0">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#07060b">
+<title>AVHUB · TOOLS FOR AV PEOPLE · Herramientas AV gratis</title>
+<meta name="description" content="Herramientas AV gratis en el navegador: pantallas LED, proyección, sistemas, cartelería, visuales VJ y juegos con el móvil. Sin anuncios ni cookies. Pruébalo.">
+<link rel="canonical" href="https://avhub.mediaservi.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AVHUB · mediaservi.com">
+<meta property="og:locale" content="es_ES">
+<meta property="og:locale:alternate" content="en_GB">
+<meta property="og:locale:alternate" content="ca_ES">
+<meta property="og:url" content="https://avhub.mediaservi.com/">
+<meta property="og:title" content="AVHUB · TOOLS FOR AV PEOPLE">
+<meta property="og:description" content="Herramientas AV de usuario a usuario: pantallas LED, proyección, sistemas, cartelería, visuales VJ y juegos. Gratis y de código abierto. Pruébalo gratis en el navegador. Lanzamiento el 7 de mayo de 2027.">
+<meta property="og:image" content="https://avhub.mediaservi.com/assets/logos/avhub-og.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Logo de AVHUB con el lanzamiento el 07.05.2027">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@mediaservi">
+<meta name="twitter:title" content="AVHUB · TOOLS FOR AV PEOPLE">
+<meta name="twitter:description" content="Herramientas AV gratis en el navegador: pantallas LED, proyección, sistemas, cartelería, visuales VJ y juegos. Pruébalo gratis.">
+<meta name="twitter:image" content="https://avhub.mediaservi.com/assets/logos/avhub-og.jpg">
+<meta name="twitter:image:alt" content="Logo de AVHUB con el lanzamiento el 07.05.2027">
+<link rel="icon" type="image/svg+xml" href="assets/logos/avhub-isotipo.svg?v=iso">
+<link rel="apple-touch-icon" href="assets/logos/avhub-apple-touch.png?v=a1">
+<link rel="manifest" href="manifest.json">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://mediaservi.com/#org","name":"mediaservi.com","url":"https://mediaservi.com/","logo":"https://mediaservi.com/assets/logos/mediaservi-apple-touch.png"},{"@type":"WebSite","@id":"https://avhub.mediaservi.com/#web","name":"AVHUB","alternateName":"AVHUB · TOOLS FOR AV PEOPLE","url":"https://avhub.mediaservi.com/","inLanguage":["es","en","ca"],"publisher":{"@id":"https://mediaservi.com/#org"}},{"@type":"WebApplication","@id":"https://avhub.mediaservi.com/#app","name":"AVHUB","url":"https://avhub.mediaservi.com/","applicationCategory":"MultimediaApplication","slogan":"TOOLS FOR AV PEOPLE","description":"Rack de herramientas AV gratuitas que funcionan en el navegador: pantallas LED y proyección, sistemas, cartelería digital, visuales VJ y juegos con el móvil como mando.","image":"https://avhub.mediaservi.com/assets/logos/avhub-og.jpg","releaseNotes":"Beta abierta; lanzamiento previsto el 7 de mayo de 2027.","hasPart":[{"@id":"https://screens.mediaservi.com/#app"},{"@id":"https://systems.mediaservi.com/#app"},{"@id":"https://adposter.mediaservi.com/#app"},{"@id":"https://vjshow.mediaservi.com/#app"},{"@id":"https://msgame.mediaservi.com/#app"}],"operatingSystem":"Navegador web (Windows, macOS, Linux, Android, iOS)","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"inLanguage":["es","en","ca"],"license":"https://www.gnu.org/licenses/gpl-3.0.html","author":{"@id":"https://mediaservi.com/#org"},"publisher":{"@id":"https://mediaservi.com/#org"}},{"@type":"WebApplication","@id":"https://screens.mediaservi.com/#app","name":"SCREENS","url":"https://screens.mediaservi.com/","applicationCategory":"DesignApplication","description":"Calculador de pantallas LED y proyección, de una pantalla a una sala inmersiva.","image":"https://avhub.mediaservi.com/assets/logos/screens-icono.svg","isPartOf":{"@id":"https://avhub.mediaservi.com/#app"},"operatingSystem":"Navegador web (Windows, macOS, Linux, Android, iOS)","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"inLanguage":["es","en","ca"],"license":"https://www.gnu.org/licenses/gpl-3.0.html","author":{"@id":"https://mediaservi.com/#org"},"publisher":{"@id":"https://mediaservi.com/#org"}},{"@type":"WebApplication","@id":"https://systems.mediaservi.com/#app","name":"SYSTEMS","url":"https://systems.mediaservi.com/","applicationCategory":"DesignApplication","description":"Configura montajes interconectados con los equipos de tu próximo proyecto: audio, vídeo, señal y escenario.","image":"https://avhub.mediaservi.com/assets/logos/systems-icono.svg","isPartOf":{"@id":"https://avhub.mediaservi.com/#app"},"operatingSystem":"Navegador web (Windows, macOS, Linux, Android, iOS)","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"inLanguage":["es","en","ca"],"license":"https://www.gnu.org/licenses/gpl-3.0.html","author":{"@id":"https://mediaservi.com/#org"},"publisher":{"@id":"https://mediaservi.com/#org"}},{"@type":"WebApplication","@id":"https://adposter.mediaservi.com/#app","name":"ADPOSTER","url":"https://adposter.mediaservi.com/","applicationCategory":"MultimediaApplication","description":"Cartelería digital sencilla pero potente: pósteres, anuncios y horarios en cualquier pantalla.","image":"https://avhub.mediaservi.com/assets/logos/adposter-icono.svg","isPartOf":{"@id":"https://avhub.mediaservi.com/#app"},"operatingSystem":"Navegador web (Windows, macOS, Linux, Android, iOS)","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"inLanguage":["es","en","ca"],"license":"https://www.gnu.org/licenses/gpl-3.0.html","author":{"@id":"https://mediaservi.com/#org"},"publisher":{"@id":"https://mediaservi.com/#org"}},{"@type":"WebApplication","@id":"https://vjshow.mediaservi.com/#app","name":"VJSHOW","url":"https://vjshow.mediaservi.com/","applicationCategory":"MultimediaApplication","description":"Visuales reactivos al audio para sesiones de VJ y salas inmersivas.","image":"https://avhub.mediaservi.com/assets/logos/vjshow-icono.svg","isPartOf":{"@id":"https://avhub.mediaservi.com/#app"},"operatingSystem":"Navegador web (Windows, macOS, Linux, Android, iOS)","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"inLanguage":["es","en","ca"],"license":"https://www.gnu.org/licenses/gpl-3.0.html","author":{"@id":"https://mediaservi.com/#org"},"publisher":{"@id":"https://mediaservi.com/#org"}},{"@type":"WebApplication","@id":"https://msgame.mediaservi.com/#app","name":"MSGAME","url":"https://msgame.mediaservi.com/","applicationCategory":"GameApplication","description":"Juegos para salas inmersivas y cualquier pantalla con tu móvil como mando.","image":"https://avhub.mediaservi.com/assets/logos/msgame-icono.svg","isPartOf":{"@id":"https://avhub.mediaservi.com/#app"},"operatingSystem":"Navegador web (Windows, macOS, Linux, Android, iOS)","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"inLanguage":["es","en","ca"],"license":"https://www.gnu.org/licenses/gpl-3.0.html","author":{"@id":"https://mediaservi.com/#org"},"publisher":{"@id":"https://mediaservi.com/#org"}}]}</script>
+<!-- tipos de letra alojados aquí mismo (assets/fonts, licencia OFL): la portada no pide nada a servidores de terceros -->
+<style>
+@font-face{font-family:'Doto';font-style:normal;font-weight:600;font-display:swap;src:url(assets/fonts/doto-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:'Doto';font-style:normal;font-weight:800;font-display:swap;src:url(assets/fonts/doto-latin-800-normal.woff2) format('woff2')}
+@font-face{font-family:'Doto';font-style:normal;font-weight:900;font-display:swap;src:url(assets/fonts/doto-latin-900-normal.woff2) format('woff2')}
+@font-face{font-family:'Inter';font-style:normal;font-weight:400;font-display:swap;src:url(assets/fonts/inter-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'Inter';font-style:normal;font-weight:600;font-display:swap;src:url(assets/fonts/inter-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:'Inter';font-style:normal;font-weight:800;font-display:swap;src:url(assets/fonts/inter-latin-800-normal.woff2) format('woff2')}
+@font-face{font-family:'Inter';font-style:normal;font-weight:900;font-display:swap;src:url(assets/fonts/inter-latin-900-normal.woff2) format('woff2')}
+@font-face{font-family:'Share Tech Mono';font-style:normal;font-weight:400;font-display:swap;src:url(assets/fonts/share-tech-mono-latin-400-normal.woff2) format('woff2')}
+</style>
+<style>
+:root{
+  --green:#00ff04; --blue:#00b4ff; --violet:#9900ff; --magenta:#e100ff;
+  --amber:#ffb000; --ink:#07060b; --text:#eef0f5; --muted:#9a98a8;
+  --steel:linear-gradient(90deg,#8d9198,#e6e8ec 22%,#a9adb4 48%,#f3f4f6 70%,#8a8e95);
+  --safe-t:env(safe-area-inset-top,0px); --safe-b:env(safe-area-inset-bottom,0px);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{min-height:100%;background:var(--ink);color:var(--text);font-family:Inter,system-ui,sans-serif;overflow-x:hidden;-webkit-tap-highlight-color:transparent}
+body{min-height:100dvh}
+a{color:inherit}
+canvas#fx{position:fixed;left:0;top:0;width:100%;height:100%;z-index:0;pointer-events:none}
+
+.page{position:relative;z-index:2;display:flex;flex-direction:column;align-items:center;min-height:100dvh;
+  padding:calc(18px + var(--safe-t)) 16px calc(18px + var(--safe-b))}
+
+/* ================= BARRA SUPERIOR ================= */
+.topbar{width:100%;max-width:1120px;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.badge,#audio-toggle{display:inline-flex;align-items:center;gap:8px;font:600 11px/1 'Share Tech Mono',monospace;letter-spacing:.2em;
+  padding:8px 12px;border-radius:999px;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.badge{color:#d8c6ff;border:1px solid rgba(153,0,255,.45);background:rgba(20,8,36,.6)}
+.badge i{width:7px;height:7px;border-radius:50%;background:var(--green);box-shadow:0 0 10px var(--green);animation:pulse 1.6s infinite}
+@keyframes pulse{50%{opacity:.25}}
+#audio-toggle{cursor:pointer;color:var(--green);border:1px solid rgba(0,255,4,.4);background:rgba(4,20,6,.6)}
+#audio-toggle .eq{display:inline-flex;gap:2px;align-items:flex-end;height:11px}
+#audio-toggle .eq b{width:2px;height:3px;background:currentColor;border-radius:1px}
+#audio-toggle.playing .eq b{animation:eq .9s infinite ease-in-out}
+#audio-toggle.playing .eq b:nth-child(2){animation-delay:.15s}#audio-toggle.playing .eq b:nth-child(3){animation-delay:.3s}#audio-toggle.playing .eq b:nth-child(4){animation-delay:.45s}
+@keyframes eq{0%,100%{height:3px}50%{height:11px}}
+/* v1.1 · selector de idioma ES/EN/CA, discreto, con la misma píldora que el audio */
+.tb-r{display:inline-flex;align-items:center;gap:8px}
+#lang-sel{display:inline-flex;align-items:center;padding:3px;border-radius:999px;border:1px solid rgba(255,255,255,.16);background:rgba(10,9,14,.55);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+#lang-sel button{font:600 11px/1 'Share Tech Mono',monospace;letter-spacing:.14em;padding:5px 7px 5px 8px;border:0;border-radius:999px;background:none;color:#8f8ca2;cursor:pointer;transition:color .2s,background .2s}
+#lang-sel button:hover{color:#fff}
+#lang-sel button[aria-pressed="true"]{color:var(--green);background:rgba(0,255,4,.1);box-shadow:inset 0 0 0 1px rgba(0,255,4,.4)}
+#lang-sel button:focus-visible,#audio-toggle:focus-visible{outline:1px solid var(--green);outline-offset:2px}
+@media (max-width:420px){.topbar{gap:6px}.tb-r{gap:5px}.badge,#audio-toggle{letter-spacing:.12em;padding:8px 9px}#lang-sel button{letter-spacing:.06em;padding:5px 5px 5px 6px}}
+
+/* ================= HÉROE ================= */
+.hero{position:relative;width:100%;max-width:1120px;display:flex;flex-direction:column;align-items:center;text-align:center;margin-top:clamp(18px,4vh,44px)}
+.hero::before{content:'';position:absolute;inset:16% -4% -2%;z-index:-1;background:radial-gradient(closest-side,rgba(7,6,11,.78),rgba(7,6,11,.45) 60%,transparent);pointer-events:none}
+.logo-wrap{position:relative;width:min(560px,82vw)}
+.logo-wrap::before{content:'';position:absolute;inset:-18% -12% -8%;background:radial-gradient(closest-side,rgba(153,0,255,.42),rgba(0,180,255,.1) 55%,transparent 75%);filter:blur(10px);z-index:-1;animation:breathe 6s ease-in-out infinite}
+@keyframes breathe{50%{opacity:.55;transform:scale(.96)}}
+.logo{display:block;width:100%;height:auto;filter:drop-shadow(0 18px 40px rgba(0,0,0,.7));animation:float 8s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-6px)}}
+.logo-wrap{animation:float 8s ease-in-out infinite}.logo{animation:none!important}
+.shine{position:absolute;inset:0;pointer-events:none;clip-path:inset(66% 0 0 0);mix-blend-mode:screen;opacity:.55;
+  -webkit-mask:url(assets/logos/avhub-logo.svg) center/100% 100% no-repeat;mask:url(assets/logos/avhub-logo.svg) center/100% 100% no-repeat;
+  background:linear-gradient(105deg,transparent 40%,rgba(255,255,255,0) 44%,rgba(255,255,255,.85) 50%,rgba(255,255,255,0) 56%,transparent 60%) no-repeat;background-size:300% 100%;
+  animation:shine 7s ease-in-out infinite}
+@keyframes shine{0%,55%{background-position:150% 0}85%,100%{background-position:-50% 0}}
+/* Móvil y táctil: logo sin máscara, sin fusión de capas y sin desenfoques animados. En algunos móviles Android esas capas pintaban un rectángulo de ruido sobre el logo */
+@media (hover:none),(max-width:760px){.shine{display:none}.logo{filter:none}.logo-wrap::before{filter:none;animation:none}}
+.kicker{margin-top:clamp(18px,3vh,28px);font:600 clamp(11px,1.6vw,13px)/1 'Share Tech Mono',monospace;letter-spacing:.42em;padding-left:.42em;color:#b3afc4}
+
+/* Lectura técnica: líneas centradas y separadas */
+/* textos en dos idiomas: cada uno se queda 8 s y el relevo es un fundido suave, escalonado y distinto en cada párrafo */
+[data-es]{transition:opacity .9s ease,filter .9s ease,transform .9s ease}[data-es].lo{opacity:0}
+[data-es].lo.fx0{filter:blur(8px);transform:translateY(7px)}[data-es].lo.fx1{filter:blur(3px);transform:scale(.965)}[data-es].lo.fx2{transform:translateY(-7px)}[data-es].lo.fx3{filter:blur(6px) brightness(1.5)}
+@media (prefers-reduced-motion:reduce){[data-es]{transition:opacity .4s ease}[data-es].lo{filter:none!important;transform:none!important}}
+.readout{margin-top:clamp(16px,2.6vh,24px);display:flex;flex-direction:column;align-items:center;gap:10px;text-align:center}
+.readout .l1{font:800 clamp(15px,2.3vw,22px)/1.2 Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#fff;text-shadow:0 0 18px rgba(225,0,255,.35)}
+.readout .l2{font:600 clamp(12px,1.8vw,15px)/1.2 'Share Tech Mono',monospace;letter-spacing:.24em;color:#c9c5d8;text-transform:uppercase}
+.readout .l2 i{font-style:normal;color:var(--green);text-shadow:0 0 8px rgba(0,255,4,.7);padding:0 .35em}
+.readout .l3{margin-top:4px;display:inline-flex;align-items:center;gap:.7em;font:800 clamp(14px,2vw,18px)/1 'Share Tech Mono',monospace;letter-spacing:.3em;padding-left:.3em;text-transform:uppercase}
+.readout .l3 span{background:linear-gradient(90deg,var(--green),var(--blue) 50%,var(--violet));-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 10px rgba(0,180,255,.45))}
+.readout .l3 b{width:28px;height:2px;background:linear-gradient(90deg,transparent,var(--green))}
+.readout .l3 b:last-child{background:linear-gradient(90deg,var(--violet),transparent)}
+
+/* ================= CUENTA ATRÁS: mini paneles LED ámbar ================= */
+.count{margin-top:clamp(22px,3.6vh,34px);display:flex;gap:clamp(6px,1.6vw,14px);justify-content:center}
+.cell{display:flex;flex-direction:column;align-items:center;gap:8px}
+.panel-led{position:relative;min-width:clamp(66px,17vw,118px);padding:4px 6px;background:none;border:0}
+.num{position:relative;text-align:center;font:900 clamp(34px,7.6vw,72px)/1 'Doto',monospace;color:rgba(255,176,0,.92);letter-spacing:.06em;font-variant-numeric:tabular-nums;
+  text-shadow:0 0 4px rgba(255,190,40,.9),0 0 18px rgba(255,140,0,.65),0 0 40px rgba(255,120,0,.3)}
+.num::before,.num::after{content:attr(data-v);position:absolute;inset:0;pointer-events:none;opacity:0}
+.num::before{color:rgba(255,60,40,.55);text-shadow:none;animation:ghostA 5.3s steps(1) infinite}
+.num::after{color:rgba(255,220,120,.4);text-shadow:0 0 12px rgba(255,170,0,.6);animation:ghostB 7.1s steps(1) infinite}
+@keyframes ghostA{0%,88%,100%{opacity:0;transform:none;clip-path:none}89%{opacity:.8;transform:translate(-3px,1px);clip-path:inset(10% 0 55% 0)}91%{opacity:.6;transform:translate(4px,-1px);clip-path:inset(60% 0 8% 0)}93%{opacity:0}}
+@keyframes ghostB{0%,93%,100%{opacity:0;transform:none}94%{opacity:.55;transform:translate(2px,0) skewX(-8deg)}96%{opacity:.35;transform:translate(-5px,0)}97%{opacity:0}}
+.cell:nth-child(2) .num::before{animation-delay:-1.7s}.cell:nth-child(3) .num::before{animation-delay:-3.1s}.cell:nth-child(4) .num::before{animation-delay:-.6s}
+.cell:nth-child(2) .num::after{animation-delay:-2.4s}.cell:nth-child(3) .num::after{animation-delay:-4.9s}.cell:nth-child(4) .num::after{animation-delay:-.9s}
+.lab{font:600 clamp(11px,1.4vw,12px)/1 'Share Tech Mono',monospace;letter-spacing:.24em;color:#9c8f7a}
+.date{margin-top:14px;font:600 12px/1 'Share Tech Mono',monospace;letter-spacing:.3em;color:#b3afc4}
+
+/* ================= RACK PRO-AV (diseño fijo, se escala entero) ================= */
+.rack-stage{position:relative;width:100%;display:flex;justify-content:center;margin-top:clamp(30px,5vh,52px)}
+.rack-scale{position:absolute;top:0;left:0;width:900px;transform-origin:top left}
+.rack-stage::before{content:'';position:absolute;bottom:-30px;left:50%;transform:translateX(-50%);width:min(900px,90vw);height:60px;border-radius:50%;
+  background:radial-gradient(closest-side,rgba(225,0,255,.5),rgba(153,0,255,.16) 60%,transparent);filter:blur(14px)}
+.rack{position:relative;width:900px;padding:14px 0 8px;border-radius:10px;background:linear-gradient(180deg,#0e0d12,#050407);border:1px solid #000;
+  box-shadow:0 40px 90px rgba(0,0,0,.8),inset 0 0 0 1px rgba(255,255,255,.05),inset 0 0 50px rgba(153,0,255,.06)}
+.rack::before,.rack::after{content:'';position:absolute;top:0;bottom:0;width:22px;background:repeating-linear-gradient(180deg,#141318 0 15px,#06050a 15px 17px,#141318 17px 33px);border:1px solid #000}
+.rack::before{left:0;border-radius:10px 0 0 10px}.rack::after{right:0;border-radius:0 10px 10px 0}
+
+.unit{position:relative;z-index:1;display:flex;align-items:center;height:104px;margin:0 6px 6px;padding:0 64px;gap:18px;text-decoration:none;color:inherit;border-radius:3px;
+  background:linear-gradient(180deg,rgba(255,255,255,.07),transparent 16%,transparent 84%,rgba(0,0,0,.5)),repeating-linear-gradient(90deg,rgba(255,255,255,.012) 0 1px,transparent 1px 3px),#18171c;
+  border-top:1px solid rgba(255,255,255,.1);border-bottom:2px solid #000;box-shadow:0 2px 0 #000;transition:filter .25s,box-shadow .25s}
+.unit:not(.off):hover,.unit:not(.off):focus-visible,.unit.live{outline:none;filter:brightness(1.12);box-shadow:0 2px 0 #000,0 0 0 1px rgba(153,0,255,.5),0 0 26px rgba(153,0,255,.25)}
+.ear{position:absolute;top:0;bottom:0;width:44px;display:flex;flex-direction:column;justify-content:space-evenly;align-items:center}
+.ear.l{left:0}.ear.r{right:0}
+.ear i{width:13px;height:9px;border-radius:5px;background:#050407;box-shadow:inset 0 1px 2px #000,0 1px 0 rgba(255,255,255,.08)}
+.ear i::after{content:'';display:block;width:9px;height:9px;margin:0 auto;border-radius:50%;background:radial-gradient(circle at 35% 35%,#9a9ca3,#3a3b40 70%);transform:scale(.8)}
+.handle{position:absolute;top:12px;bottom:12px;width:9px;border-radius:5px;background:var(--steel);box-shadow:0 0 0 1px #000,0 3px 6px rgba(0,0,0,.6)}
+.ear.l .handle{left:30px}.ear.r .handle{right:30px}
+
+/* LCD con nombre fijo y descripción en scroll */
+/* nombre de cada equipo: su logo grabado en el frontal (rebajado, como a láser) con los colores serigrafiados; a su lado, el LCD con la explicación */
+.grab{flex:none;width:132px;height:40px;display:flex;align-items:center}
+.grab img{display:block;height:34px;width:auto;max-width:100%;opacity:.88;filter:saturate(.66) brightness(.68) drop-shadow(0 -1px 0 #000) drop-shadow(0 -1px 1px rgba(0,0,0,.85)) drop-shadow(0 1px 0 rgba(255,255,255,.09))}   /* tinta mate, hundida en el metal: sombra arriba y un hilo de luz abajo */
+.lcd{flex:none;width:246px;height:40px;display:flex;align-items:center;padding:0 10px;border-radius:4px;background:#04050a;border:1px solid #000;
+  box-shadow:inset 0 0 12px #000,0 1px 0 rgba(255,255,255,.06);overflow:hidden;
+  background-image:radial-gradient(circle,rgba(var(--ug,0,255,4),.09) 0 1px,transparent 1.4px);background-size:4px 4px}
+/* un solo LCD por equipo: letra de terminal de 8 bits (VT323, servida desde assets/fonts), nítida y legible, en el color del logo del equipo y con el halo del propio panel */
+@font-face{font-family:'VT323';src:url(assets/fonts/vt323-latin-400-normal.woff2) format('woff2');font-display:swap}
+.lcd .sc span{font:400 27px/1 'VT323',monospace;letter-spacing:.05em;color:var(--uc,var(--green));text-shadow:0 0 9px rgba(var(--ug,0,255,4),.8),0 0 2px rgba(var(--ug,0,255,4),.6);font-style:normal;white-space:nowrap}
+.lcd .sc{position:relative;flex:1;min-width:0;height:100%;overflow:hidden;-webkit-mask:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+.lcd .sc span{position:absolute;top:50%;left:0;transform:translate(0,-50%);padding-left:100%;animation:scroll var(--d,40s) linear infinite}
+@keyframes scroll{to{transform:translate(-100%,-50%)}}
+.go{position:relative;flex:none;width:30px;display:block;transition:transform .25s}
+.go img{position:relative;display:block;width:100%;height:auto;filter:grayscale(1) brightness(.85);transition:filter .25s}
+/* anillo de LED: una copia de la flecha, en negro, cuyo contorno de 2-3 px se pinta con el color del equipo y respira */
+.go .ring{position:absolute;left:0;top:0;opacity:.75;filter:brightness(0) drop-shadow(2px 0 0 var(--uc,#fff)) drop-shadow(-2px 0 0 var(--uc,#fff)) drop-shadow(0 2px 0 var(--uc,#fff)) drop-shadow(0 -2px 0 var(--uc,#fff)) drop-shadow(0 0 5px var(--uc,#fff));animation:anillo 3.4s ease-in-out infinite}
+@keyframes anillo{0%,100%{opacity:.22}50%{opacity:1}}
+.go .pl{position:relative;display:block;width:100%;filter:saturate(.85) brightness(.88);transition:filter .25s;aspect-ratio:443/531;background:linear-gradient(155deg,rgba(255,255,255,.42),rgba(255,255,255,0) 46%,rgba(0,0,0,.3)),var(--uc,#fff);-webkit-mask:url(assets/logos/avhub-play.svg) center/contain no-repeat;mask:url(assets/logos/avhub-play.svg) center/contain no-repeat}   /* la flecha, del color del logo de su equipo */
+.unit:hover .go,.unit.live .go{transform:scale(1.08)}
+.unit:hover .go .pl,.unit.live .go .pl{filter:none}
+/* panel de cada equipo: la pantalla siempre en el mismo sitio, separada de la tecla de play; después, testigos y conectores propios, y a la derecha el pulsador de encendido */
+.panel{flex:1;min-width:0;display:flex;align-items:center;justify-content:flex-start;gap:12px;padding-left:12px}
+.panel .push{margin-left:auto}
+
+.monitor{position:relative;flex:none;border-radius:4px;background:#000;border:2px solid #2a2930;box-shadow:inset 0 0 0 1px #000,0 0 0 1px rgba(255,255,255,.06),0 0 16px rgba(0,180,255,.12);overflow:hidden}
+.monitor canvas{width:100%;height:100%;display:block}
+.monitor::after{content:'';position:absolute;inset:0;background:linear-gradient(135deg,rgba(255,255,255,.12),transparent 40%);pointer-events:none}
+.m-sm{width:112px;height:63px}
+.knob{width:32px;height:32px;border-radius:50%;flex:none;background:radial-gradient(circle at 35% 30%,#4a4950,#121116 70%);border:2px solid #050407;box-shadow:0 3px 6px rgba(0,0,0,.7),inset 0 -2px 4px rgba(0,0,0,.6);position:relative}
+.knob::before{content:'';position:absolute;left:50%;top:4px;width:3px;height:8px;margin-left:-1.5px;border-radius:2px;background:#ff8a00;box-shadow:0 0 5px #ff8a00;transform-origin:50% 12px;transform:rotate(var(--r,-30deg))}
+.knob.sm{width:24px;height:24px}.knob.sm::before{height:6px;transform-origin:50% 8px}
+.btn{width:20px;height:14px;border-radius:3px;flex:none;background:linear-gradient(180deg,#3a3940,#1c1b20);border:1px solid #000;box-shadow:0 2px 0 #000,inset 0 1px 0 rgba(255,255,255,.12)}
+.btn.g{background:linear-gradient(180deg,#2bff3e,#0e9a19);box-shadow:0 2px 0 #000,0 0 10px rgba(0,255,4,.6)}
+.btn.o{background:linear-gradient(180deg,#ff9a2e,#c25700);box-shadow:0 2px 0 #000,0 0 10px rgba(255,138,0,.5)}
+.btn.r{background:linear-gradient(180deg,#ff4d5a,#a1101c);box-shadow:0 2px 0 #000,0 0 10px rgba(255,48,64,.5)}
+.btn.m{background:linear-gradient(180deg,#e64dff,#7a00b8);box-shadow:0 2px 0 #000,0 0 10px rgba(225,0,255,.55)}
+.btn.b{background:linear-gradient(180deg,#3fc6ff,#006aa8);box-shadow:0 2px 0 #000,0 0 10px rgba(0,180,255,.5)}
+.btn.off{filter:brightness(.35) saturate(.4);box-shadow:0 2px 0 #000}
+.col{display:flex;flex-direction:column;gap:6px;align-items:center}
+.row{display:flex;gap:6px;align-items:center}
+.ports{display:flex;gap:8px;align-items:flex-end}
+.stat{display:flex;flex-direction:column;gap:9px;flex:none}
+.st{display:flex;align-items:center;gap:5px;font:400 7px/1 'Share Tech Mono',monospace;letter-spacing:.08em;color:#8d8a9c}
+.led{width:6px;height:6px;border-radius:50%;flex:none;background:#1b1c20;box-shadow:inset 0 1px 1px #000,0 1px 0 rgba(255,255,255,.06);transition:background .08s,box-shadow .08s}
+.led.on{background:rgb(var(--lc,0,255,4));box-shadow:0 0 7px rgb(var(--lc,0,255,4)),inset 0 -1px 1px rgba(0,0,0,.3)}
+.c-rj{width:20px;height:17px;background:#050506;border:2px solid #a9adb4;border-radius:2px;position:relative;box-shadow:inset 0 3px 4px #000}
+.c-rj::before{content:'';position:absolute;left:5px;right:5px;bottom:0;height:4px;background:#17181c;border-top:1px solid #33353b}
+.c-rj i{position:absolute;top:1px;width:4px;height:3px;border-radius:1px;background:#1b1c20}
+.c-rj i:first-child{left:2px;--lc:0,255,4}.c-rj i:last-child{right:2px;--lc:255,176,0}
+.c-rj i.on{background:rgb(var(--lc));box-shadow:0 0 5px rgb(var(--lc))}
+.c-xlr{width:24px;height:24px;border-radius:50%;position:relative;border:1px solid #000;box-shadow:inset 0 1px 0 rgba(255,255,255,.3),0 1px 2px #000;
+  background:radial-gradient(circle at 34% 42%,#d5d8de 0 1.7px,transparent 2.1px),radial-gradient(circle at 66% 42%,#d5d8de 0 1.7px,transparent 2.1px),radial-gradient(circle at 50% 68%,#d5d8de 0 1.7px,transparent 2.1px),radial-gradient(circle,#060607 0 56%,#8a8e95 58% 70%,#4a4d53 72% 100%)}
+.c-xlr::after{content:'';position:absolute;left:8px;top:-3px;width:6px;height:5px;border-radius:1px;background:linear-gradient(#c9ccd2,#7a7e86);border:1px solid #000}
+.c-jack{width:18px;height:18px;border-radius:50%;border:1px solid #000;box-shadow:0 1px 2px #000;background:radial-gradient(circle,#000 0 26%,#2a2b30 28% 40%,#b9bcc2 42% 62%,#6c7078 64% 100%)}
+/* pulsador de encendido, común a todos los equipos: anillo de luz fijo en el color del equipo */
+.push{position:relative;width:26px;height:26px;border-radius:50%;flex:none;background:radial-gradient(circle at 35% 30%,#5a5b62,#1a1a1f 70%);border:1px solid #000;box-shadow:0 2px 3px #000,0 0 0 2px #09090c,inset 0 1px 0 rgba(255,255,255,.18)}
+.push::before{content:"";position:absolute;left:50%;top:50%;width:11px;height:11px;margin:-5.5px 0 0 -5.5px;box-sizing:border-box;border:2px solid #ff2a1f;border-top-color:transparent;border-radius:50%;filter:drop-shadow(0 0 2px #ff2a1f) drop-shadow(0 0 5px rgba(255,42,31,.7))}
+.push::after{content:"";position:absolute;left:50%;top:50%;width:2px;height:7px;margin:-8px 0 0 -1px;border-radius:1px;background:#ff5a4d;box-shadow:0 0 3px #ff2a1f,0 0 6px rgba(255,42,31,.8)}
+/* botón de encendido: apaga del todo ese equipo (y solo ese); no abre su web */
+.push{cursor:pointer;transform:scale(var(--pk,1))}.push:active{transform:scale(var(--pk,1)) translateY(1px)}.push:focus-visible{outline:2px solid #9900ff;outline-offset:3px}
+/* equipo apagado: la luz ambiente sobre el metal no cambia (el frontal se ve igual); solo se apagan las pantallas, los testigos y el botón de entrar.
+   Ni el apagado ni el encendido son de golpe: las pantallas se cierran en una línea y los testigos caen uno a uno; al encender, arranque con barra de carga. */
+.unit.off{cursor:default}.unit.off:focus-visible{outline:none}
+.lcd .sc,.monitor canvas{transition:opacity .25s}.monitor{transition:box-shadow .6s}.go{transition:transform .25s,opacity .7s}.push::before,.push::after{transition:border-color .35s,background .35s,box-shadow .35s,filter .35s}
+.unit.off .lcd .sc,.unit.off .monitor canvas{opacity:0}
+.unit.off .monitor{box-shadow:inset 0 0 0 1px #000,0 0 0 1px rgba(255,255,255,.06)}
+.led.dark{background:#1b1c20!important;box-shadow:inset 0 1px 1px #000,0 1px 0 rgba(255,255,255,.06)!important;transition:background .3s,box-shadow .3s}
+.unit.off .go{opacity:.3;transform:none!important}.unit.off .go .ring{animation:none!important;opacity:0}.unit.off .go .pl{filter:grayscale(1) brightness(.5)!important}.go .ring{transition:opacity .6s}.go .pl{transition:filter .6s}
+.unit.off .push::before{border-color:#4a110d;border-top-color:transparent;filter:none}.unit.off .push::after{background:#4a110d;box-shadow:none}
+.unit.bye .monitor canvas{animation:crtOff .62s cubic-bezier(.5,0,.8,.4) both}.unit.bye .lcd .sc{animation:lcdOff .75s linear both}
+.unit.boot .monitor canvas{animation:crtOn .7s cubic-bezier(.2,.7,.3,1) .95s both}.unit.boot .lcd .sc{animation:lcdOn .5s steps(1) 1.15s both}.unit.boot .go{animation:goOn .6s ease 1.3s both}
+.lcd .bootmsg{position:absolute;inset:0;display:flex;align-items:center;padding:0 10px;font:400 25px/1 'VT323',monospace;letter-spacing:.05em;white-space:nowrap;color:var(--uc,var(--green));text-shadow:0 0 9px rgba(var(--ug,0,255,4),.8),0 0 2px rgba(var(--ug,0,255,4),.6);pointer-events:none}
+.lcd{position:relative}
+@keyframes crtOff{0%{transform:none;filter:brightness(1);opacity:1}38%{transform:scale(1,.035);filter:brightness(3.2);opacity:1}72%{transform:scale(.03,.03);filter:brightness(6);opacity:1}100%{transform:scale(0,0);filter:brightness(6);opacity:0}}
+@keyframes crtOn{0%{transform:scale(.02,.03);filter:brightness(6);opacity:0}6%{transform:scale(.02,.03);filter:brightness(6);opacity:1}30%{transform:scale(1,.035);filter:brightness(3.5);opacity:1}62%{transform:none;filter:brightness(2.1);opacity:1}100%{transform:none;filter:brightness(1);opacity:1}}
+@keyframes lcdOff{0%{opacity:1}14%{opacity:.35}22%{opacity:.95}40%{opacity:.5}100%{opacity:0}}
+@keyframes lcdOn{0%{opacity:0}20%{opacity:.8}40%{opacity:.15}60%,100%{opacity:1}}
+@keyframes goOn{0%{opacity:.3}100%{opacity:1}}
+@media (prefers-reduced-motion:reduce){.unit.bye .monitor canvas,.unit.bye .lcd .sc,.unit.boot .monitor canvas,.unit.boot .lcd .sc,.unit.boot .go{animation:none}}
+.port{display:flex;flex-direction:column;align-items:center;gap:4px;font:600 7px/1 'Share Tech Mono',monospace;letter-spacing:.06em;color:#8d8a9c;white-space:nowrap}
+.hdmi{width:28px;height:11px;background:#000;border:2px solid #a9adb4;clip-path:polygon(0 0,100% 0,100% 55%,86% 100%,14% 100%,0 55%);position:relative}
+.hdmi::after{content:'';position:absolute;left:4px;right:4px;top:3px;height:2px;background:#c9a227}
+.usb3{width:21px;height:10px;background:#000;border:2px solid #a9adb4;border-radius:1px;position:relative}
+.usb3::after{content:'';position:absolute;left:2px;right:2px;top:1px;height:3px;background:#1e6dff}
+.usbc{width:19px;height:8px;border-radius:5px;background:#000;border:2px solid #a9adb4}
+.rj{width:16px;height:14px;background:#000;border:2px solid #a9adb4}
+.matrix{display:grid;grid-template-columns:repeat(4,14px);gap:4px}
+.matrix .btn{width:14px;height:11px}
+.dotlcd{flex:none;width:176px;height:54px;border-radius:4px;background:#01030a;border:1px solid #000;box-shadow:inset 0 0 12px #000,0 1px 0 rgba(255,255,255,.06);padding:4px}
+.dotlcd canvas{width:100%;height:100%;display:block}
+.fader{position:relative;width:78px;height:12px;border-radius:7px;background:#050407;border:1px solid #000;box-shadow:inset 0 0 6px #000}
+.fader i{position:absolute;top:-6px;left:var(--x,40%);width:12px;height:22px;margin-left:-6px;border-radius:3px;background:var(--steel);box-shadow:0 2px 5px rgba(0,0,0,.8);transition:left 1.6s ease-in-out}
+.pads{display:grid;grid-template-columns:repeat(4,15px);gap:4px}
+.pads .btn{width:15px;height:15px;border-radius:3px}
+.meter{display:flex;gap:2px;align-items:flex-end;height:40px;padding:3px;background:#050407;border:1px solid #000;border-radius:2px}
+.meter b{width:4px;height:100%;background:linear-gradient(0deg,#0f3 0 60%,#ff0 60% 80%,#f33 80%);-webkit-mask:linear-gradient(0deg,#000 var(--v,40%),transparent var(--v,40%));mask:linear-gradient(0deg,#000 var(--v,40%),transparent var(--v,40%))}
+.dpad{position:relative;width:40px;height:40px;flex:none}
+.dpad::before,.dpad::after{content:'';position:absolute;background:linear-gradient(180deg,#3a3940,#17161b);border:1px solid #000;border-radius:3px;box-shadow:0 2px 0 #000}
+.dpad::before{left:13px;top:0;width:14px;height:40px}.dpad::after{top:13px;left:0;width:40px;height:14px}
+.slot{width:62px;height:9px;border-radius:2px;background:#000;box-shadow:inset 0 2px 3px #000,0 1px 0 rgba(255,255,255,.08)}
+.rack-foot{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:6px 34px 2px;font:600 10px/1 'Share Tech Mono',monospace;letter-spacing:.16em;color:#5f5c70}
+.rack-foot .bar{flex:1;height:3px;border-radius:3px;background:linear-gradient(90deg,var(--violet),var(--blue),var(--green));background-size:200% 100%;animation:flow 4s linear infinite;opacity:.7}
+@keyframes flow{to{background-position:-200% 0}}
+
+/* ================= PIE ================= */
+.site-foot{width:100%;max-width:1120px;margin-top:auto;padding-top:clamp(36px,6vh,64px);display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;
+  font:600 11px/1.4 'Share Tech Mono',monospace;letter-spacing:.18em;color:#77748a}
+#acc-beta,#acc-admin{user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;cursor:default}
+#acc-beta{display:inline-flex;align-items:center;gap:8px}
+.wip-led{width:8px;height:8px;border-radius:50%;background:#ff9900;box-shadow:0 0 10px #ff9900;animation:pulse 2s infinite}
+.site-foot .foot-r{display:flex;align-items:center;gap:.45em;flex-wrap:wrap;justify-content:center}#foot-fallo{display:inline-flex;gap:.5em;margin-left:.5em}
+.site-foot a{text-decoration:none;color:#a19eb2;transition:color .2s}.site-foot a:hover{color:#fff}
+@media (max-width:620px){.site-foot{justify-content:center;text-align:center}.readout .l2{letter-spacing:.12em}.readout .l3{letter-spacing:.2em}}
+.readout p{text-wrap:balance}
+/* v1.1 · en TV y ordenador con poca altura (1920×1080, 1440×900, 1024×768) el logo y los márgenes se ajustan a la altura para que el rack suba */
+@media (min-width:900px) and (max-height:1100px){.hero{margin-top:clamp(10px,2vh,44px)}.logo-wrap{width:min(560px,82vw,44vh)}.kicker{margin-top:clamp(12px,2vh,28px)}.count{margin-top:clamp(14px,2.4vh,34px)}.rack-stage{margin-top:clamp(20px,3vh,52px)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<canvas id="fx" aria-hidden="true"></canvas>
+
+<main class="page">
+  <h1 style="position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0">AVHUB · TOOLS FOR AV PEOPLE · Herramientas AV de usuario a usuario, gratis en el navegador</h1>
+  <header class="topbar">
+    <span class="badge"><i></i>LAUNCH SEQUENCE</span>
+    <span class="tb-r"><span id="lang-sel" role="group" aria-label="Idioma · Language · Idioma"><button type="button" data-l="es" title="Español" aria-pressed="false">ES</button><button type="button" data-l="en" title="English" aria-pressed="false">EN</button><button type="button" data-l="ca" title="Català" aria-pressed="false">CA</button></span>
+    <button id="audio-toggle" type="button" aria-pressed="false" aria-label="Activar o desactivar música"><span class="eq"><b></b><b></b><b></b><b></b></span><span id="audio-label">AUDIO OFF</span></button></span>
+  </header>
+
+  <section class="hero">
+    <div class="logo-wrap"><img class="logo" src="assets/logos/avhub-logo.svg" alt="AVHUB" width="2978" height="1817" fetchpriority="high"><span class="shine" aria-hidden="true"></span></div>
+    <p class="kicker">TOOLS FOR AV PEOPLE</p>
+    <div class="readout">
+      <p class="l1" data-es="Herramientas AV de usuario a usuario" data-en="AV tools, from user to user" data-ca="Eines AV d’usuari a usuari">Herramientas AV de usuario a usuario</p>
+      <p class="l2" data-es="Pantallas LED<i>·</i>Proyección<i>·</i>Sistemas" data-en="LED screens<i>·</i>Projection<i>·</i>Systems" data-ca="Pantalles LED<i>·</i>Projecció<i>·</i>Sistemes">Pantallas LED<i>·</i>Proyección<i>·</i>Sistemas</p>
+      <p class="l2" data-es="Cartelería<i>·</i>Visuales<i>·</i>Juego interactivo" data-en="Signage<i>·</i>Visuals<i>·</i>Interactive gaming" data-ca="Cartelleria<i>·</i>Visuals<i>·</i>Joc interactiu">Cartelería<i>·</i>Visuales<i>·</i>Juego interactivo</p>
+      <p class="l3"><b></b><span data-es="Todo en una sola app" data-en="All in one app" data-ca="Tot en una sola app">Todo en una sola app</span><b></b></p>
+    </div>
+    <div class="count" role="timer" aria-label="Cuenta atrás para el lanzamiento">
+      <div class="cell"><div class="panel-led"><div class="num" id="fc-d">000</div></div><div class="lab" data-tx="DÍAS|DAYS|DIES">DÍAS</div></div>
+      <div class="cell"><div class="panel-led"><div class="num" id="fc-h">00</div></div><div class="lab" data-tx="HORAS|HOURS|HORES">HORAS</div></div>
+      <div class="cell"><div class="panel-led"><div class="num" id="fc-m">00</div></div><div class="lab">MIN</div></div>
+      <div class="cell"><div class="panel-led"><div class="num" id="fc-s">00</div></div><div class="lab" data-tx="SEG|SEC|SEG">SEG</div></div>
+    </div>
+    <p class="date" data-es="LANZAMIENTO · 07.05.2027" data-en="LAUNCH · 07.05.2027" data-ca="LLANÇAMENT · 07.05.2027">LANZAMIENTO · 07.05.2027</p>
+  </section>
+
+  <section class="rack-stage" aria-label="Herramientas de AVHUB" id="rack-stage">
+    <div class="rack-scale" id="rack-scale">
+    <div class="rack">
+
+      <a class="unit" style="--uc:#d4ff00;--ug:212,255,0" href="https://screens.mediaservi.com" target="_blank" rel="noopener noreferrer">
+        <span class="ear l"><i></i><span class="handle"></span><i></i></span>
+        <span class="grab"><img src="assets/logos/screens-logo.svg" alt="SCREENS"></span><span class="lcd"><span class="sc"><span data-tx="Calculador de pantallas LED y proyección, de una pantalla a una sala inmersiva|LED screen and projection calculator, from a single screen to an immersive room|Calculadora de pantalles LED i projecció, d’una pantalla a una sala immersiva">Calculador de pantallas LED y proyección, de una pantalla a una sala inmersiva</span></span></span>
+        <span class="go"><img class="ring" src="assets/logos/avhub-play.svg" alt=""><i class="pl"></i></span>
+        <span class="panel">
+          <span class="monitor m-sm"><canvas id="mon-a" width="256" height="144"></canvas></span><span class="monitor m-sm"><canvas id="mon-b" width="256" height="144"></canvas></span><span class="push" title="POWER"></span>
+        </span>
+        <span class="ear r"><i></i><span class="handle"></span><i></i></span>
+      </a>
+
+      <a class="unit" style="--uc:#00b4ff;--ug:0,180,255" href="https://systems.mediaservi.com" target="_blank" rel="noopener noreferrer">
+        <span class="ear l"><i></i><span class="handle"></span><i></i></span>
+        <span class="grab"><img src="assets/logos/systems-logo.svg" alt="SYSTEMS"></span><span class="lcd"><span class="sc"><span data-tx="Configura montajes interconectados con los equipos de tu próximo proyecto|Set up interconnected rigs with the gear for your next project|Configura muntatges interconnectats amb els equips del teu proper projecte">Configura montajes interconectados con los equipos de tu próximo proyecto</span></span></span>
+        <span class="go"><img class="ring" src="assets/logos/avhub-play.svg" alt=""><i class="pl"></i></span>
+        <span class="panel">
+          <span class="monitor m-sm"><canvas id="mon-sys" width="256" height="144"></canvas></span><span class="stat"><span class="st"><i class="led" data-blink="on" style="--lc:0,255,4"></i>PWR</span><span class="st"><i class="led" data-blink="slow" style="--lc:0,180,255"></i>SYNC</span><span class="st"><i class="led" data-blink="rare" style="--lc:255,48,64"></i>CLIP</span></span><span class="ports"><span class="port"><span class="c-xlr"></span>XLR</span><span class="port"><span class="c-rj"><i data-blink="net"></i><i data-blink="net"></i></span>LAN</span></span><span class="push" title="POWER"></span>
+        </span>
+        <span class="ear r"><i></i><span class="handle"></span><i></i></span>
+      </a>
+
+      <a class="unit" style="--uc:#ffb000;--ug:255,176,0" href="https://adposter.mediaservi.com" target="_blank" rel="noopener noreferrer">
+        <span class="ear l"><i></i><span class="handle"></span><i></i></span>
+        <span class="grab"><img src="assets/logos/adposter-logo.svg" alt="ADPOSTER"></span><span class="lcd"><span class="sc"><span data-tx="Cartelería digital sencilla pero potente: pósteres, anuncios y horarios en cualquier pantalla|Simple yet powerful digital signage: posters, ads and schedules on any screen|Cartelleria digital senzilla però potent: pòsters, anuncis i horaris a qualsevol pantalla">Cartelería digital sencilla pero potente: pósteres, anuncios y horarios en cualquier pantalla</span></span></span>
+        <span class="go"><img class="ring" src="assets/logos/avhub-play.svg" alt=""><i class="pl"></i></span>
+        <span class="panel">
+          <span class="monitor m-sm"><canvas id="mon-news" width="256" height="144"></canvas></span><span class="stat"><span class="st"><i class="led" data-blink="on" style="--lc:0,255,4"></i>PWR</span><span class="st"><i class="led" data-blink="fast" style="--lc:255,176,0"></i>NET</span><span class="st"><i class="led" data-blink="slow" style="--lc:255,48,64"></i>PLAY</span></span><span class="ports"><span class="port"><span class="c-rj"><i data-blink="net"></i><i data-blink="net"></i></span>LAN</span><span class="port"><span class="usbc"></span>USB-C</span></span><span class="push" title="POWER"></span>
+        </span>
+        <span class="ear r"><i></i><span class="handle"></span><i></i></span>
+      </a>
+
+      <a class="unit" style="--uc:#00ff04;--ug:0,255,4" href="https://vjshow.mediaservi.com" target="_blank" rel="noopener noreferrer">
+        <span class="ear l"><i></i><span class="handle"></span><i></i></span>
+        <span class="grab"><img src="assets/logos/vjshow-logo.svg" alt="VJSHOW"></span><span class="lcd"><span class="sc"><span data-tx="Visuales reactivos al audio para sesiones de VJ y salas inmersivas|Audio-reactive visuals for VJ sets and immersive rooms|Visuals reactius a l’àudio per a sessions de VJ i sales immersives">Visuales reactivos al audio para sesiones de VJ y salas inmersivas</span></span></span>
+        <span class="go"><img class="ring" src="assets/logos/avhub-play.svg" alt=""><i class="pl"></i></span>
+        <span class="panel">
+          <span class="monitor m-sm"><canvas id="mon-vj" width="288" height="162"></canvas></span><span class="stat"><span class="st"><i class="led" data-blink="on" style="--lc:0,255,4"></i>PWR</span><span class="st"><i class="led" data-blink="beat" style="--lc:0,255,4"></i>BEAT</span><span class="st"><i class="led" data-blink="slow" style="--lc:0,180,255"></i>OUT</span></span><span class="ports"><span class="port"><span class="hdmi"></span>HDMI</span><span class="port"><span class="c-jack"></span>AUDIO</span></span><span class="push" title="POWER"></span>
+        </span>
+        <span class="ear r"><i></i><span class="handle"></span><i></i></span>
+      </a>
+
+      <a class="unit" style="--uc:#e100ff;--ug:225,0,255" href="https://msgame.mediaservi.com" target="_blank" rel="noopener noreferrer">
+        <span class="ear l"><i></i><span class="handle"></span><i></i></span>
+        <span class="grab"><img src="assets/logos/msgame-logo.svg?v=5" alt="MSGAME"></span><span class="lcd"><span class="sc"><span data-tx="Juegos para salas inmersivas con tu móvil como mando|Games for immersive rooms with your phone as the controller|Jocs per a sales immersives amb el mòbil com a comandament">Juegos para salas inmersivas con tu móvil como mando</span></span></span>
+        <span class="go"><img class="ring" src="assets/logos/avhub-play.svg" alt=""><i class="pl"></i></span>
+        <span class="panel">
+          <span class="monitor m-sm"><canvas id="mon-game" width="288" height="162"></canvas></span><span class="stat"><span class="st"><i class="led" data-blink="on" style="--lc:0,255,4"></i>PWR</span><span class="st"><i class="led" data-blink="slow" style="--lc:225,0,255"></i>P1</span><span class="st"><i class="led" data-blink="slow" style="--lc:0,180,255"></i>P2</span></span><span class="ports"><span class="port"><span class="usb3"></span>USB</span><span class="port"><span class="hdmi"></span>HDMI</span></span><span class="push" title="POWER"></span>
+        </span>
+        <span class="ear r"><i></i><span class="handle"></span><i></i></span>
+      </a>
+
+      <div class="rack-foot"><span>SYS READY</span><span class="bar"></span><span>v0 · 2027</span></div>
+    </div>
+    </div>
+  </section>
+
+  <footer class="site-foot">
+    <div id="acc-beta"><span class="wip-led"></span>WORK IN PROGRESS</div>
+    <div class="foot-r"><span id="acc-admin" class="cred">AVHUB v1.2 · mediaservi.com</span> · <a href="#aviso" data-aviso="AVHUB" data-es="AVISO LEGAL" data-en="LEGAL NOTICE" data-ca="AVÍS LEGAL">AVISO LEGAL</a> · <a href="#accesos" id="acc-dir" data-es="ACCESOS DIRECTOS" data-en="DIRECT LINKS" data-ca="ACCESSOS DIRECTES">ACCESOS DIRECTOS</a></div>
+  </footer>
+</main>
+
+<script src="credito.js"></script>
+<script>/* aviso legal, común a toda la familia (la portada no lleva botón de instalar ni seta de fallos: cada app se instala por separado y los fallos de la portada los arreglamos nosotros) */
+/* v1.1 · idioma (es/en/ca): ?lang= › el elegido antes (avhub-lang) › el navegador. Sin elección, los rótulos alternan el idioma del visitante con el inglés;
+   con elección se quedan fijos. El pie, el aviso, los accesos y los enlaces a las apps y a mediaservi.com van en el idioma actual (?lang=) */
+var AV_IDI = ['es', 'en', 'ca'];
+var avElegido = (function () { var q = ''; try { q = (new URLSearchParams(location.search).get('lang') || '').slice(0, 2).toLowerCase(); } catch (e) {}
+  if (AV_IDI.indexOf(q) >= 0) { try { localStorage.setItem('avhub-lang', q); } catch (e) {} return q; }
+  try { q = localStorage.getItem('avhub-lang') || ''; } catch (e) { q = ''; } return AV_IDI.indexOf(q) >= 0 ? q : ''; })();
+var avNav = (function () { var l = String(navigator.language || 'es').slice(0, 2).toLowerCase(); return AV_IDI.indexOf(l) >= 0 ? l : (l === 'gl' || l === 'eu' ? 'es' : 'en'); })();
+var avLang = function () { return avElegido || avNav; };
+var avConLang = function (u) { try { var x = new URL(u, location.href); if (!/(^|\.)mediaservi\.com$/.test(x.hostname) || x.hostname === location.hostname) return u; x.searchParams.set('lang', avLang()); return x.href; } catch (e) { return u; } };
+var avEnlaces = function (raiz) { [].forEach.call((raiz || document).querySelectorAll('a[href^="http"]'), function (a) { var n = avConLang(a.href); if (n !== a.href) a.href = n; }); };
+var avIdioma = function (fundido) { var l = avLang(); document.documentElement.lang = l;
+  [].forEach.call(document.querySelectorAll('#lang-sel button'), function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-l') === l)); });
+  [].forEach.call(document.querySelectorAll('[data-tx]'), function (el) { var t = el.getAttribute('data-tx').split('|'); el.textContent = t[AV_IDI.indexOf(l)] || t[0]; });
+  [].forEach.call(document.querySelectorAll('.lcd .sc span[data-tx]'), function (t) { t.style.setProperty('--d', Math.max(16, t.offsetWidth / 30).toFixed(1) + 's'); });
+  var fijo = avElegido || (l === 'ca' ? 'ca' : '');
+  if (fijo) [].forEach.call(document.querySelectorAll('[data-es]'), function (el) { if (!fundido) { el.innerHTML = el.dataset[fijo]; return; } el.classList.add('lo'); setTimeout(function () { el.innerHTML = el.dataset[fijo]; el.classList.remove('lo'); }, 960); });
+  try { document.querySelector('[data-aviso]').setAttribute('data-idioma', l); } catch (e) {}
+  avEnlaces(); };
+avIdioma(false);
+document.getElementById('lang-sel').addEventListener('click', function (e) { var b = e.target.closest('button[data-l]'); if (!b) return; e.stopPropagation(); avElegido = b.getAttribute('data-l'); try { localStorage.setItem('avhub-lang', avElegido); } catch (x) {}
+  try { var u = new URL(location.href); if (u.searchParams.has('lang')) { u.searchParams.set('lang', avElegido); history.replaceState(null, '', u.pathname + u.search + u.hash); } } catch (x) {} avIdioma(true); });
+/* red de seguridad: cualquier enlace a mediaservi.com o a una app que se pulse lleva el idioma actual */
+['click', 'auxclick'].forEach(function (ev) { document.addEventListener(ev, function (e) { var a = e.target && e.target.closest ? e.target.closest('a[href^="http"]') : null; if (a) { var n = avConLang(a.href); if (n !== a.href) a.href = n; } }, true); });
+/* pie común a todas las apps (solo cambian la app y la versión); el aviso legal es el propio de AVHUB */
+var AVHUB_VERSION = '1.2';
+(function () { var c = document.getElementById('acc-admin'); if (!c || !window.AVCREDITO) return; var pinta = function () { c.innerHTML = AVCREDITO.html('AVHUB', AVHUB_VERSION, avLang(), { sinAviso: true }); avEnlaces(c); }; pinta(); AVCREDITO.alCambiar(pinta); })();
+</script>
+<script>/* ACCESOS DIRECTOS (norma del 27-11-2026): la portada y una línea por app, con la dirección entera y COPIAR; es/en/ca según el navegador · #accesos lo abre al cargar */
+(function () {
+  'use strict';
+  var T = { es: ['Accesos directos', 'Estás aquí', 'Copiar', 'Copiado', 'Cerrar', 'Portada: todas las herramientas', 'Pantallas LED y proyección', 'Audio, escenario y sistemas', 'Cartelería digital', 'Visuales reactivos a la música', 'Juegos con el móvil como mando'],
+            en: ['Direct links', 'You are here', 'Copy', 'Copied', 'Close', 'Home: all the tools', 'LED screens and projection', 'Audio, stage and systems', 'Digital signage', 'Music-reactive visuals', 'Games with your phone as controller'],
+            ca: ['Accessos directes', 'Ets aquí', 'Copiar', 'Copiat', 'Tancar', 'Portada: totes les eines', 'Pantalles LED i projecció', 'Àudio, escenari i sistemes', 'Cartelleria digital', 'Visuals reactius a la música', 'Jocs amb el mòbil com a comandament'] };
+  var A = [['AVHUB', 'https://avhub.mediaservi.com/', 5, '#a46bff'], ['SCREENS', 'https://screens.mediaservi.com/', 6, '#d4ff00'], ['SYSTEMS', 'https://systems.mediaservi.com/', 7, '#00b4ff'], ['ADPOSTER', 'https://adposter.mediaservi.com/', 8, '#ffb000'], ['VJSHOW', 'https://vjshow.mediaservi.com/', 9, '#00ff04'], ['MSGAME', 'https://msgame.mediaservi.com/', 10, '#e100ff']];
+  var lang = function () { return window.avLang ? avLang() : 'es'; };   // v1.1 · el idioma de la portada
+  var esc = function (x) { return String(x).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
+  function copia(v, b, t) {
+    var ok = function () { b.textContent = t[3]; b.classList.add('ok'); setTimeout(function () { b.textContent = t[2]; b.classList.remove('ok'); }, 1600); };
+    try { navigator.clipboard.writeText(v).then(ok, function () { viejo(); }); } catch (e) { viejo(); }
+    function viejo() { var x = document.createElement('textarea'); x.value = v; x.setAttribute('readonly', ''); x.style.cssText = 'position:fixed;opacity:0;left:-9999px'; document.body.appendChild(x); x.select(); try { document.execCommand('copy'); ok(); } catch (e) {} x.remove(); }
+  }
+  function abrir() {
+    if (document.querySelector('.ad-ov')) return;
+    if (!document.getElementById('ad-css')) { var st = document.createElement('style'); st.id = 'ad-css'; st.textContent =
+      '.ad-ov{position:fixed;inset:0;z-index:2147483002;display:grid;place-items:center;padding:12px;box-sizing:border-box;background:rgba(4,4,8,.74);-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px)}' +
+      '.ad-win{width:min(40rem,100%);max-height:calc(100dvh - 24px);overflow:auto;box-sizing:border-box;border-radius:14px;background:linear-gradient(180deg,#2b2c31,#1b1c20);border:1px solid #000;box-shadow:0 0 0 1px rgba(255,255,255,.08) inset,0 1.4rem 3rem rgba(0,0,0,.7);padding:16px 18px 14px;color:#d6dbe2;font:500 14px/1.4 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;text-align:left;letter-spacing:0;text-transform:none}' +
+      '.ad-win h3{margin:0 0 10px;font:600 .82rem/1.2 "Share Tech Mono",monospace;letter-spacing:.2em;text-transform:uppercase;color:#a19eb2}' +
+      '.ad-f{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;align-items:center;padding:9px 10px;margin:0 0 6px;border-radius:9px;background:#141418;border:1px solid #000;box-shadow:inset 0 1px 0 rgba(255,255,255,.04)}' +
+      '.ad-f.yo{background:#1c1626;box-shadow:inset 0 0 0 1px var(--c),0 0 14px -6px var(--c)}' +
+      '.ad-n{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;min-width:0}.ad-n a{font:800 .95rem/1.2 Inter,system-ui,sans-serif;letter-spacing:.02em;color:var(--c);text-decoration:none}.ad-n a:hover{text-decoration:underline}' +
+      '.ad-n small{font-size:.8em;color:#9a97ab}.ad-n em{font:600 .68rem/1 "Share Tech Mono",monospace;font-style:normal;letter-spacing:.14em;text-transform:uppercase;color:#14101c;background:var(--c);padding:3px 6px;border-radius:4px}' +
+      '.ad-u{grid-column:1;font:500 .84rem/1.3 "Share Tech Mono",monospace;color:#e9ecf1;overflow-wrap:anywhere;user-select:all;-webkit-user-select:all}' +
+      '.ad-c{grid-column:2;grid-row:1/span 2;min-width:6.4em;padding:9px 10px;border-radius:8px;border:1px solid #000;font:800 .72rem/1 Inter,system-ui,sans-serif;letter-spacing:.1em;text-transform:uppercase;cursor:pointer;color:#e9ecf1;background:linear-gradient(180deg,#4a4c54,#2e3036);box-shadow:inset 0 1px 0 rgba(255,255,255,.18),0 2px 0 #000}.ad-c.ok{color:#0b1a00;background:linear-gradient(180deg,#b6ff3a,#6fd400)}' +
+      '.ad-x{display:block;margin:8px 0 0 auto;padding:10px 18px;border-radius:9px;border:1px solid #000;font:800 .8rem/1 Inter,system-ui,sans-serif;letter-spacing:.1em;text-transform:uppercase;cursor:pointer;color:#e9ecf1;background:linear-gradient(180deg,#4a4c54,#2e3036);box-shadow:inset 0 1px 0 rgba(255,255,255,.18),0 2px 0 #000}' +
+      '.ad-win button:focus-visible,.ad-win a:focus-visible{outline:2px solid #fff;outline-offset:2px}' +
+      '@media (max-width:420px){.ad-win{padding:14px 12px 12px}.ad-f{gap:2px 8px;padding:8px 9px;margin-bottom:5px}.ad-u{font-size:.76rem}.ad-n small{font-size:.74em}.ad-c{min-width:0;padding:8px 9px;font-size:.66rem}}';
+      document.head.appendChild(st); }
+    var t = T[lang()], antes = document.activeElement, ov = document.createElement('div'); ov.className = 'ad-ov';
+    ov.innerHTML = '<div class="ad-win" role="dialog" aria-modal="true" aria-label="' + esc(t[0]) + '"><h3>' + esc(t[0]) + '</h3>' + A.map(function (a, i) {
+      return '<div class="ad-f' + (i ? '' : ' yo') + '" style="--c:' + a[3] + '"><span class="ad-n"><a href="' + (i ? avConLang(a[1]) : a[1]) + '"' + (i ? ' target="_blank" rel="noopener noreferrer"' : '') + '>' + a[0] + '</a><small>' + esc(t[a[2]]) + '</small>' + (i ? '' : '<em>' + esc(t[1]) + '</em>') + '</span><span class="ad-u">' + a[1] + '</span><button type="button" class="ad-c" data-u="' + a[1] + '">' + esc(t[2]) + '</button></div>';
+    }).join('') + '<button type="button" class="ad-x">' + esc(t[4]) + '</button></div>';
+    var cerrar = function () { document.removeEventListener('keydown', tecla, true); ov.remove(); try { if (location.hash === '#accesos') history.replaceState(null, '', location.pathname + location.search); } catch (e) {} try { if (antes && antes.focus) antes.focus(); } catch (e) {} }, tecla = function (e) { if (e.key === 'Escape') { e.preventDefault(); e.stopPropagation(); cerrar(); } };
+    ov.addEventListener('click', function (e) { var c = e.target.closest('.ad-c'); if (c) { copia(c.getAttribute('data-u'), c, t); return; } if (e.target.closest('.ad-x')) cerrar(); });
+    ov.addEventListener('mousedown', function (e) { if (e.target === ov) cerrar(); });
+    document.addEventListener('keydown', tecla, true); document.body.appendChild(ov); try { ov.querySelector('.ad-c').focus({ preventScroll: true }); } catch (e) {}
+  }
+  document.getElementById('acc-dir').addEventListener('click', function (e) { e.preventDefault(); abrir(); });
+  try { if (location.hash === '#accesos') setTimeout(abrir, 700); } catch (e) {}
+})();
+</script>
+<audio id="bg-music" data-src="assets/audio/music-digital-technology.mp3" loop preload="none"></audio>
+
+<script>
+(() => {
+  'use strict';
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const rnd = (a, b) => a + Math.random() * (b - a);
+  const pick = a => a[Math.floor(Math.random() * a.length)];
+  const img = src => { const i = new Image(); i.src = src; return i; };
+
+  /* ===================================================================
+     ESCENARIO: humo magenta con simulación de fluidos real (Navier-Stokes en GPU)
+     + haces de cabezas móviles y láseres calculados en el mismo shader,
+     iluminados por la densidad del humo (efecto volumétrico). Origen siempre fuera de pantalla.
+     =================================================================== */
+  const cv = document.getElementById('fx');
+  const gl = cv.getContext('webgl2', { alpha: false, antialias: false, premultipliedAlpha: false, preserveDrawingBuffer: false });
+  const PALETTE = [[1, 1, 1], [.88, 0, 1], [0, 1, .02], [0, .7, 1], [.6, 0, 1]];
+  const heads = [.06, .2, .34, .5, .66, .8, .94].map((x, i) => ({ x, ph: rnd(0, 6.28), sp: rnd(.035, .06), amp: rnd(.25, .4), base: (i - 3) * .06, col: PALETTE[i % PALETTE.length].slice(), tgt: null }));
+  const lasers = [{ x: .02, ph: 0 }, { x: .98, ph: 2.5 }];
+  let fxMode = 0, fxModeT = 12, simT = 0;
+  function startFluid() {
+    if (!gl) return false;
+    const ext = gl.getExtension('EXT_color_buffer_float') || gl.getExtension('EXT_color_buffer_half_float');
+    if (!ext) return false;
+    gl.getExtension('OES_texture_float_linear');
+    const VS = `#version 300 es
+      in vec2 aPos; out vec2 vUv, vL, vR, vT, vB; uniform vec2 texel;
+      void main(){ vUv = aPos*.5+.5; vL = vUv-vec2(texel.x,0.); vR = vUv+vec2(texel.x,0.); vT = vUv+vec2(0.,texel.y); vB = vUv-vec2(0.,texel.y); gl_Position = vec4(aPos,0.,1.); }`;
+    const H = '#version 300 es\nprecision highp float; precision highp sampler2D; in vec2 vUv, vL, vR, vT, vB; out vec4 o;\n';
+    const FS = {
+      advect: H + `uniform sampler2D vel, src; uniform vec2 texel; uniform float dt, diss;
+        void main(){ vec2 c = vUv - dt*texture(vel,vUv).xy*texel; o = texture(src,c)/(1.+diss*dt); }`,
+      force: H + `uniform sampler2D vel, dye; uniform float dt, buoy, t;
+        void main(){ vec2 v = texture(vel,vUv).xy; float d = texture(dye,vUv).r;
+          v.y += dt*buoy*d; v.x += dt*buoy*.05*d*sin(vUv.y*4.+t*.25+vUv.x*3.); o = vec4(v,0.,1.); }`,
+      curl: H + `uniform sampler2D vel; void main(){ o = vec4(.5*(texture(vel,vR).y-texture(vel,vL).y-texture(vel,vT).x+texture(vel,vB).x),0.,0.,1.); }`,
+      vort: H + `uniform sampler2D vel, curl; uniform float dt, k;
+        void main(){ float L=texture(curl,vL).x,R=texture(curl,vR).x,T=texture(curl,vT).x,B=texture(curl,vB).x,C=texture(curl,vUv).x;
+          vec2 f = .5*vec2(abs(T)-abs(B),abs(R)-abs(L)); f /= length(f)+1e-4; f *= k*C; f.y *= -1.;
+          o = vec4(texture(vel,vUv).xy+f*dt,0.,1.); }`,
+      div: H + `uniform sampler2D vel;
+        void main(){ float L=texture(vel,vL).x,R=texture(vel,vR).x,T=texture(vel,vT).y,B=texture(vel,vB).y; vec2 C=texture(vel,vUv).xy;
+          if(vL.x<0.)L=-C.x; if(vR.x>1.)R=-C.x; if(vT.y>1.)T=-C.y; if(vB.y<0.)B=-C.y; o=vec4(.5*(R-L+T-B),0.,0.,1.); }`,
+      pres: H + `uniform sampler2D p, dv;
+        void main(){ o = vec4((texture(p,vL).x+texture(p,vR).x+texture(p,vB).x+texture(p,vT).x-texture(dv,vUv).x)*.25,0.,0.,1.); }`,
+      grad: H + `uniform sampler2D p, vel;
+        void main(){ vec2 v = texture(vel,vUv).xy - vec2(texture(p,vR).x-texture(p,vL).x, texture(p,vT).x-texture(p,vB).x); o = vec4(v,0.,1.); }`,
+      splat: H + `uniform sampler2D src; uniform vec2 pt; uniform vec3 val; uniform float r, ar;
+        void main(){ vec2 d = vUv-pt; d.x *= ar; o = vec4(texture(src,vUv).xyz + val*exp(-dot(d,d)/r),1.); }`,
+      show: H + `uniform sampler2D dye; uniform float ar, t; uniform int nb; uniform vec4 bg[9]; uniform vec4 bc[9];
+        void main(){
+          vec2 uv = vUv; vec2 tx = 5./vec2(textureSize(dye,0));
+          float d = (texture(dye,uv).r*2.+texture(dye,uv+vec2(tx.x,0.)).r+texture(dye,uv-vec2(tx.x,0.)).r+texture(dye,uv+vec2(0.,tx.y)).r+texture(dye,uv-vec2(0.,tx.y)).r)/6.;
+          float du = texture(dye,uv+vec2(0.,.015)).r;
+          float dens = (1.-exp(-d*1.3))*smoothstep(.95,.15,uv.y);
+          vec3 base = mix(vec3(.016,.012,.03), vec3(.06,.016,.09), smoothstep(1.,0.,uv.y));
+          float lit = clamp(.65 + (d-du)*2.2, .35, 1.25);          // autosombreado suave: volutas con relieve
+          vec3 smoke = vec3(.85,.1,1.)*dens*lit*.62 + vec3(1.,.55,1.)*pow(dens,3.)*.12;
+          vec3 col = base + smoke;
+          vec2 p = vec2(uv.x*ar, uv.y);
+          for(int i=0;i<9;i++){ if(i>=nb) break;
+            vec2 org = vec2(bg[i].x*ar, bg[i].y); vec2 dir = vec2(cos(bg[i].z), sin(bg[i].z));
+            vec2 q = p-org; float al = dot(q,dir); float pe = abs(q.x*dir.y-q.y*dir.x);
+            float w = bg[i].w*(.02+al*.16); float cone = smoothstep(w,w*.15,pe)*step(0.,al)*exp(-al*.55);
+            col += bc[i].rgb*cone*bc[i].a*(.6+1.3*dens); }
+          o = vec4(col,1.); }`
+    };
+    const mk = (type, src) => { const s = gl.createShader(type); gl.shaderSource(s, src); gl.compileShader(s); if (!gl.getShaderParameter(s, gl.COMPILE_STATUS)) throw gl.getShaderInfoLog(s); return s; };
+    const vs = mk(gl.VERTEX_SHADER, VS), P = {};
+    for (const k in FS) { const p = gl.createProgram(); gl.attachShader(p, vs); gl.attachShader(p, mk(gl.FRAGMENT_SHADER, FS[k])); gl.bindAttribLocation(p, 0, 'aPos'); gl.linkProgram(p);
+      if (!gl.getProgramParameter(p, gl.LINK_STATUS)) throw gl.getProgramInfoLog(p); const u = {}; const n = gl.getProgramParameter(p, gl.ACTIVE_UNIFORMS);
+      for (let i = 0; i < n; i++) { const nm = gl.getActiveUniform(p, i).name.replace(/\[0\]$/, ''); u[nm] = gl.getUniformLocation(p, nm.includes('[') ? nm : nm); u[nm + '[]'] = gl.getUniformLocation(p, nm + '[0]'); } P[k] = { p, u }; }
+    const buf = gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER, buf); gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1, -1, 1, -1, -1, 1, 1, 1]), gl.STATIC_DRAW);
+    gl.enableVertexAttribArray(0); gl.vertexAttribPointer(0, 2, gl.FLOAT, false, 0, 0);
+    function fbo(w, h) { const tex = gl.createTexture(); gl.bindTexture(gl.TEXTURE_2D, tex);
+      gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.LINEAR); gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, gl.LINEAR);
+      gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE); gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE);
+      gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA16F, w, h, 0, gl.RGBA, gl.HALF_FLOAT, null);
+      const f = gl.createFramebuffer(); gl.bindFramebuffer(gl.FRAMEBUFFER, f); gl.framebufferTexture2D(gl.FRAMEBUFFER, gl.COLOR_ATTACHMENT0, gl.TEXTURE_2D, tex, 0);
+      gl.viewport(0, 0, w, h); gl.clearColor(0, 0, 0, 1); gl.clear(gl.COLOR_BUFFER_BIT); return { tex, f, w, h }; }
+    const dbl = (w, h) => { let a = fbo(w, h), b = fbo(w, h); return { get r() { return a; }, get w() { return b; }, swap() { [a, b] = [b, a]; } }; };
+    let SW, SH, DW, DH, vel, dye, prs, dv, crl, AR = 1;
+    function alloc() {
+      const mob = innerWidth <= 620;
+      cv.width = Math.round(innerWidth * (mob ? .6 : .55)); cv.height = Math.round(innerHeight * (mob ? .6 : .55));
+      AR = cv.width / cv.height; const sim = mob ? 96 : 128, dres = mob ? 320 : 512;
+      SH = sim; SW = Math.round(sim * AR); DH = dres; DW = Math.round(dres * AR);
+      vel = dbl(SW, SH); dye = dbl(DW, DH); prs = dbl(SW, SH); dv = fbo(SW, SH); crl = fbo(SW, SH);
+    }
+    alloc(); let rt; addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(alloc, 250); });
+    const tex = (u, t, i) => { gl.activeTexture(gl.TEXTURE0 + i); gl.bindTexture(gl.TEXTURE_2D, t.tex); gl.uniform1i(u, i); };
+    const run = (prog, target, w, h) => { gl.bindFramebuffer(gl.FRAMEBUFFER, target ? target.f : null); gl.viewport(0, 0, w, h); gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4); };
+    function splat(x, y, vx, vy, dens, r) {
+      const S = P.splat; gl.useProgram(S.p); gl.uniform2f(S.u.texel, 1 / SW, 1 / SH);
+      gl.uniform1f(S.u.ar, AR); gl.uniform2f(S.u.pt, x, y); gl.uniform1f(S.u.r, r);
+      tex(S.u.src, vel.r, 0); gl.uniform3f(S.u.val, vx, vy, 0); run(S, vel.w, SW, SH); vel.swap();
+      gl.uniform2f(S.u.texel, 1 / DW, 1 / DH); tex(S.u.src, dye.r, 0); gl.uniform3f(S.u.val, dens, 0, 0); run(S, dye.w, DW, DH); dye.swap();
+    }
+    const emit = [...Array(6)].map((_, i) => ({ x: (i + .5) / 6, ph: rnd(0, 6.28), sp: rnd(.05, .12) }));
+    let last = performance.now(), running = true;
+    function step(now) {
+      if (!running) return;
+      const dt = Math.min(.033, (now - last) / 1000); last = now; simT += dt;
+      // emisores de humo a ras de suelo (máquinas de niebla que se mueven despacio)
+      emit.forEach((e, i) => { const x = e.x + Math.sin(simT * e.sp + e.ph) * .07;
+        if (Math.random() < dt * 6) splat(x, -.04, rnd(-4, 4), rnd(6, 14), rnd(.04, .07), .02 + Math.random() * .015); });
+      if (Math.random() < dt * .15) splat(rnd(.05, .95), -.02, rnd(-10, 10), rnd(20, 40), .12, .012);   // bocanada suave
+      gl.useProgram(P.force.p); gl.uniform2f(P.force.u.texel, 1 / SW, 1 / SH); tex(P.force.u.vel, vel.r, 0); tex(P.force.u.dye, dye.r, 1);
+      gl.uniform1f(P.force.u.dt, dt); gl.uniform1f(P.force.u.buoy, 18); gl.uniform1f(P.force.u.t, simT); run(P.force, vel.w, SW, SH); vel.swap();
+      gl.useProgram(P.curl.p); gl.uniform2f(P.curl.u.texel, 1 / SW, 1 / SH); tex(P.curl.u.vel, vel.r, 0); run(P.curl, crl, SW, SH);
+      gl.useProgram(P.vort.p); gl.uniform2f(P.vort.u.texel, 1 / SW, 1 / SH); tex(P.vort.u.vel, vel.r, 0); tex(P.vort.u.curl, crl, 1); gl.uniform1f(P.vort.u.dt, dt); gl.uniform1f(P.vort.u.k, 0.); run(P.vort, vel.w, SW, SH); vel.swap();
+      gl.useProgram(P.div.p); gl.uniform2f(P.div.u.texel, 1 / SW, 1 / SH); tex(P.div.u.vel, vel.r, 0); run(P.div, dv, SW, SH);
+      gl.useProgram(P.pres.p); gl.uniform2f(P.pres.u.texel, 1 / SW, 1 / SH); tex(P.pres.u.dv, dv, 1);
+      for (let i = 0; i < 20; i++) { tex(P.pres.u.p, prs.r, 0); run(P.pres, prs.w, SW, SH); prs.swap(); }
+      gl.useProgram(P.grad.p); gl.uniform2f(P.grad.u.texel, 1 / SW, 1 / SH); tex(P.grad.u.p, prs.r, 0); tex(P.grad.u.vel, vel.r, 1); run(P.grad, vel.w, SW, SH); vel.swap();
+      gl.useProgram(P.advect.p); gl.uniform2f(P.advect.u.texel, 1 / SW, 1 / SH); gl.uniform1f(P.advect.u.dt, dt);
+      tex(P.advect.u.vel, vel.r, 0); tex(P.advect.u.src, vel.r, 1); gl.uniform1f(P.advect.u.diss, .6); run(P.advect, vel.w, SW, SH); vel.swap();
+      tex(P.advect.u.vel, vel.r, 0); tex(P.advect.u.src, dye.r, 1); gl.uniform1f(P.advect.u.diss, .22); run(P.advect, dye.w, DW, DH); dye.swap();
+      // haces (origen siempre fuera de pantalla)
+      fxModeT -= dt;
+      if (fxModeT <= 0) { fxMode = (fxMode + 1) % 3; fxModeT = rnd(12, 18); if (fxMode === 2) heads.forEach((h, i) => h.tgt = PALETTE[(i + Math.floor(simT)) % PALETTE.length]); }
+      const bgA = new Float32Array(36), bcA = new Float32Array(36); let n = 0;
+      const mobK = innerWidth <= 620 ? .6 : 1;
+      heads.forEach((h, i) => {
+        if (h.tgt) for (let k = 0; k < 3; k++) h.col[k] += (h.tgt[k] - h.col[k]) * Math.min(1, dt * .6);
+        let ang = -Math.PI / 2 - h.base + Math.sin(simT * h.sp * 2 * Math.PI / 4 + h.ph) * h.amp;
+        if (fxMode === 1) ang = -Math.PI / 2 + Math.sin(simT * .18 + i * .9) * .45;
+        bgA.set([h.x, 1.25, ang, 1.0], n * 4); bcA.set([...h.col, .5 * mobK], n * 4); n++;
+      });
+      lasers.forEach(L => { const ang = Math.PI / 2 + (L.x < .5 ? -.5 : .5) + Math.sin(simT * .08 + L.ph) * .3;
+        bgA.set([L.x, -.25, ang, .3], n * 4); bcA.set([0, 1, .02, 1.1 * mobK], n * 4); n++; });
+      const S = P.show; gl.useProgram(S.p); gl.uniform2f(S.u.texel, 1 / DW, 1 / DH); tex(S.u.dye, dye.r, 0);
+      gl.uniform1f(S.u.ar, AR); gl.uniform1f(S.u.t, simT); gl.uniform1i(S.u.nb, n); gl.uniform4fv(S.u['bg[]'], bgA); gl.uniform4fv(S.u['bc[]'], bcA);
+      run(S, null, cv.width, cv.height);
+      if (!reduce) requestAnimationFrame(step);
+    }
+    requestAnimationFrame(step);
+    document.addEventListener('visibilitychange', () => { running = !document.hidden; if (running && !reduce) { last = performance.now(); requestAnimationFrame(step); } });
+    return true;
+  }
+  let fluidOK = false; try { fluidOK = startFluid(); } catch (e) { console.warn('fluid', e); fluidOK = false; }
+  if (!fluidOK) { cv.style.background = 'radial-gradient(ellipse at 50% 110%,rgba(225,0,255,.45),transparent 60%),linear-gradient(180deg,#040307,#14051c)'; }
+
+  /* ===================================================================
+     RACK: diseño fijo que se escala entero (nunca se apila ni cambia de forma)
+     =================================================================== */
+  const stage = document.getElementById('rack-stage'), sc = document.getElementById('rack-scale');
+  function fitRack() {
+    const margin = innerWidth <= 620 ? 26 : 16;
+    const sw = stage.clientWidth, k = Math.min(1, (document.documentElement.clientWidth - 2 * margin) / 900);
+    sc.style.transform = `scale(${k})`;
+    sc.style.setProperty('--pk', Math.min(1.7, Math.max(1, .62 / k)).toFixed(2));   /* 02-12-2026 · móvil: el POWER escalado con el rack quedaba en 10 px; se dibuja hasta 1,7 veces más grande */
+    sc.style.left = ((sw - 900 * k) / 2) + 'px';
+    stage.style.height = (sc.firstElementChild.offsetHeight * k) + 'px';
+  }
+  stage.style.display = 'block';
+  addEventListener('resize', fitRack); fitRack(); document.fonts && document.fonts.ready.then(fitRack);
+  // LCD de cada equipo: todos pasan el texto a la misma velocidad de lectura (unos 30 px por segundo), sea largo o corto
+  const lcdRitmo = () => document.querySelectorAll('.lcd .sc span').forEach(t => t.style.setProperty('--d', Math.max(16, t.offsetWidth / 30).toFixed(1) + 's'));
+  lcdRitmo(); document.fonts && document.fonts.ready.then(lcdRitmo);
+
+  const units = [...document.querySelectorAll('.unit')];
+  if (!reduce) setInterval(() => { units.forEach(u => u.classList.remove('live')); const on = units.filter(u => !u.classList.contains('off')); if (on.length) pick(on).classList.add('live'); }, 3000);
+  // clic del pulsador (sintetizado): chasquido del interruptor más un golpe grave; al encender, un segundo clic de relé y un tono que sube; al apagar, un tono que cae
+  let pctx = null;
+  const clicPower = on => { try { pctx = pctx || new (window.AudioContext || window.webkitAudioContext)(); pctx.resume(); const t = pctx.currentTime + .005, sr = pctx.sampleRate;
+    const chas = (t0, f, v) => { const n = Math.floor(sr * .035), bf = pctx.createBuffer(1, n, sr), d = bf.getChannelData(0); for (let i = 0; i < n; i++) d[i] = (Math.random() * 2 - 1) * Math.pow(1 - i / n, 7); const sc = pctx.createBufferSource(), bp = pctx.createBiquadFilter(), g = pctx.createGain(); sc.buffer = bf; bp.type = 'bandpass'; bp.frequency.value = f; bp.Q.value = 1.1; g.gain.value = v; sc.connect(bp); bp.connect(g); g.connect(pctx.destination); sc.start(t0); };
+    const tono = (t0, f1, f2, dur, v, tipo) => { const o = pctx.createOscillator(), g = pctx.createGain(); o.type = tipo || 'sine'; o.frequency.setValueAtTime(f1, t0); o.frequency.exponentialRampToValueAtTime(f2, t0 + dur); g.gain.setValueAtTime(.0001, t0); g.gain.exponentialRampToValueAtTime(v, t0 + .012); g.gain.exponentialRampToValueAtTime(.0001, t0 + dur); o.connect(g); g.connect(pctx.destination); o.start(t0); o.stop(t0 + dur + .02); };
+    chas(t, on ? 2700 : 1900, .55); tono(t, on ? 150 : 115, 48, .09, .4);
+    if (on) { chas(t + .2, 3400, .22); tono(t + .22, 90, 420, .75, .035, 'triangle'); } else tono(t + .03, 520, 60, .55, .04, 'triangle'); } catch (e) {} };
+  // botón de encendido de cada equipo: lo apaga o lo enciende; apagado, el equipo no abre su web
+  document.querySelectorAll('.push').forEach(p => { const u = p.closest('.unit'); p.setAttribute('role', 'button'); p.tabIndex = 0; p.setAttribute('aria-label', 'POWER'); p.setAttribute('aria-pressed', 'true');
+    const leds = [...u.querySelectorAll('.led')], lcd = u.querySelector('.lcd'); let ts = [];
+    const luego = (f, ms) => ts.push(setTimeout(f, reduce ? 0 : ms)), limpia = () => { ts.forEach(clearTimeout); ts = []; u.classList.remove('bye', 'boot'); const m = lcd && lcd.querySelector('.bootmsg'); if (m) m.remove(); };
+    const tog = e => { e.preventDefault(); e.stopPropagation(); const off = !u.classList.contains('off'); limpia(); clicPower(!off); u.classList.remove('live'); p.setAttribute('aria-pressed', String(!off));
+      if (off) {   // apagar: las pantallas se cierran en una línea, los testigos caen uno a uno y el botón de entrar se va quedando sin luz
+        u.classList.add('off', 'bye'); leds.forEach((l, i) => luego(() => l.classList.add('dark'), 90 + i * 70)); luego(() => u.classList.remove('bye'), 900);
+      } else {     // encender: primero el piloto, luego los testigos en fila, la barra de carga en el visor y, al final, las pantallas
+        u.classList.remove('off'); u.classList.add('boot'); leds.forEach(l => l.classList.add('dark')); leds.forEach((l, i) => luego(() => l.classList.remove('dark'), 260 + i * 110));
+        if (lcd && !reduce) { const m = document.createElement('i'); m.className = 'bootmsg'; lcd.appendChild(m); for (let k = 0; k <= 8; k++) luego(() => { m.textContent = 'BOOT [' + '#'.repeat(k) + '-'.repeat(8 - k) + ']'; }, 120 + k * 115); luego(() => m.remove(), 1150); }
+        luego(() => u.classList.remove('boot'), 2000);
+      } };
+    p.addEventListener('click', tog); p.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') tog(e); }); });
+  units.forEach(u => u.addEventListener('click', e => { if (u.classList.contains('off')) e.preventDefault(); }));
+  /* móvil: un toque a menos de 22 px (en pantalla) del POWER lo pulsa, aunque caiga fuera del botón diminuto, y no abre la app */
+  stage.addEventListener('click', e => { if (!e.isTrusted || e.target.closest('.push')) return; let best = null, bd = 22;
+    document.querySelectorAll('.push').forEach(p => { const r = p.getBoundingClientRect(); if (r.width >= 30) return; const d = Math.hypot(e.clientX - (r.left + r.width / 2), e.clientY - (r.top + r.height / 2)); if (d < bd) { bd = d; best = p; } });
+    if (best) { e.preventDefault(); e.stopPropagation(); best.click(); } }, true);
+
+  // testigos y actividad de red: cada uno con su propio reloj, para que nada parpadee a la vez
+  let beat = 0;
+  const cada = (fn, a, b) => { if (reduce) { fn(); return; } (function v() { fn(); setTimeout(v, rnd(a, b)); })(); };
+  document.querySelectorAll('[data-blink]').forEach(e => { const m = e.dataset.blink;
+    if (m === 'on') e.classList.add('on');
+    else if (m === 'net') cada(() => e.classList.toggle('on', Math.random() < .55), 50, 380);
+    else if (m === 'fast') cada(() => e.classList.toggle('on', Math.random() < .7), 90, 520);
+    else if (m === 'beat') { if (!reduce) setInterval(() => { beat = 1; e.classList.add('on'); setTimeout(() => e.classList.remove('on'), 110); }, 500); }
+    else if (m === 'rare') cada(() => { if (Math.random() < .25) { e.classList.add('on'); setTimeout(() => e.classList.remove('on'), 260); } }, 900, 2600);
+    else cada(() => e.classList.toggle('on', Math.random() < .8), 800, 2800); });
+
+  /* ---------- SCREENS: dos monitores que enseñan lo que hace la app (muro LED, sala inmersiva con proyección, carta de ajuste…) ----------
+     Cada monitor cambia de contenido por su cuenta, a intervalos al azar, con una transición de vídeo distinta cada vez y algún fallo de señal. */
+  const scChart = img('assets/rack/screencalc-chart.webp');
+  const vjF = [...Array(10).keys()].map(i => img(`assets/rack/vj-fondo${i}.webp`));
+  const MW = 256, MH = 144, MODES = ['carta', 'sala', 'muro', 'barras', 'calibrado', 'sala', 'carta', 'live', 'muro'];
+  const lienzo = (w = MW, h = MH) => { const c = document.createElement('canvas'); c.width = w; c.height = h; return c.getContext('2d'); };
+  const mkMon = (id, mode, res) => ({ out: document.getElementById(id).getContext('2d'), g: lienzo(), old: lienzo(), mode, t0: 0, res, live: Math.floor(rnd(0, 10)), tr: null, trT: 1, next: rnd(3.5, 6.5), gl: 0 });
+  const monA = mkMon('mon-a', 'carta', true), monB = mkMon('mon-b', 'sala', false);
+  const listo = im => im.complete && im.naturalWidth > 0;
+  function nextMode(m, other) {
+    let nm; do nm = pick(MODES); while (nm === m.mode || nm === other.mode);
+    m.old.drawImage(m.out.canvas, 0, 0); m.mode = nm; m.t0 = 0; m.live = Math.floor(rnd(0, 10));
+    m.tr = pick(['fundido', 'cortina', 'glitch', 'nieve', 'empuje', 'glitch']); m.trT = 0; m.next = rnd(3.8, 7.5);
+  }
+  function pintaModo(m) {
+    const g = m.g, w = MW, h = MH, t = m.t0; g.globalAlpha = 1; g.textBaseline = 'middle';
+    switch (m.mode) {
+      case 'carta': if (listo(scChart)) { g.drawImage(scChart, 0, 0, w, h); break; }   // la carta de ajuste del simulador; si aún no ha cargado, barras
+      case 'barras': {
+        const c = ['#c0c0c0', '#c0c000', '#00c0c0', '#00c000', '#c000c0', '#c00000', '#0000c0'];
+        c.forEach((k, i) => { g.fillStyle = k; g.fillRect(i * w / 7, 0, w / 7 + 1, h * .68); });
+        ['#0000c0', '#111', '#c000c0', '#111', '#00c0c0', '#111', '#c0c0c0'].forEach((k, i) => { g.fillStyle = k; g.fillRect(i * w / 7, h * .68, w / 7 + 1, h * .08); });
+        const gr = g.createLinearGradient(0, 0, w, 0); gr.addColorStop(0, '#000'); gr.addColorStop(1, '#fff'); g.fillStyle = gr; g.fillRect(0, h * .76, w, h * .24); break; }
+      case 'calibrado': {
+        g.fillStyle = '#000'; g.fillRect(0, 0, w, h);
+        for (let y = 0; y < h; y += 6) for (let x = 0; x < w; x += 6) { const on = ((x / 6 + y / 6 + Math.floor(t * 3)) % 4) !== 0; g.fillStyle = on ? '#00e000' : '#003300'; g.fillRect(x + 1, y + 1, 4, 4); }
+        const sx = (t * 90) % w; g.fillStyle = 'rgba(255,255,255,.75)'; g.fillRect(sx, 0, 3, h); break; }
+      case 'live': {
+        const im = vjF[m.live]; g.fillStyle = '#000'; g.fillRect(0, 0, w, h); if (listo(im)) { const z = 1 + t * .015; g.drawImage(im, -(z - 1) * w / 2, -(z - 1) * h / 2, w * z, h * z); }
+        if (Math.floor(t * 1.6) % 2 === 0) { g.fillStyle = '#ff2020'; g.beginPath(); g.arc(14, 14, 5, 0, 6.3); g.fill(); }
+        g.fillStyle = '#fff'; g.font = '800 13px Doto, monospace'; g.textAlign = 'left'; g.fillText('LIVE', 24, 15); break; }
+      case 'muro': {   // un muro LED que se monta cabinet a cabinet, con su escala humana y sus medidas
+        const gr = g.createLinearGradient(0, 0, 0, h); gr.addColorStop(0, '#0a0f14'); gr.addColorStop(1, '#030405'); g.fillStyle = gr; g.fillRect(0, 0, w, h);
+        const cols = 8, rows = 4, ww = 168, wh = 88, x0 = 60, y0 = 16, cw = ww / cols, ch = wh / rows, n = Math.floor(t * 9) % (cols * rows + 40), im = vjF[m.live], ok = listo(im);
+        for (let j = 0; j < rows; j++) for (let i = 0; i < cols; i++) { const k = (rows - 1 - j) * cols + i, x = x0 + i * cw, y = y0 + j * ch;
+          if (k < n) { if (ok) g.drawImage(im, im.naturalWidth * i / cols, im.naturalHeight * j / rows, im.naturalWidth / cols, im.naturalHeight / rows, x + .5, y + .5, cw - 1, ch - 1); else { g.fillStyle = `hsl(${(i * 26 + j * 34) % 360} 85% 50%)`; g.fillRect(x + .5, y + .5, cw - 1, ch - 1); } }
+          else { g.strokeStyle = 'rgba(212,255,0,.4)'; g.lineWidth = 1; g.strokeRect(x + 1, y + 1, cw - 2, ch - 2); } }
+        g.fillStyle = 'rgba(255,255,255,.8)'; const px = x0 - 18, py = y0 + wh; g.beginPath(); g.arc(px, py - 31, 4.4, 0, 6.3); g.fill(); g.fillRect(px - 3.6, py - 25, 7.2, 25);
+        g.fillStyle = '#d4ff00'; g.font = '700 13px Doto, monospace'; g.textAlign = 'center'; g.fillText('5,0 × 3,0 m · P2.6 · 1920×1152', w / 2 + 8, h - 15); break; }
+      case 'sala': {   // sala inmersiva: tres paredes proyectadas en perspectiva, proyectores en el techo y dos personas dentro
+        const im = vjF[m.live], ok = listo(im), bx = 72, by = 30, bw = w - 144, bh = 62, N = 36;
+        g.fillStyle = '#030305'; g.fillRect(0, 0, w, h);
+        if (ok) { const iw = im.naturalWidth, ih = im.naturalHeight, pan = (Math.sin(t * .3) * .5 + .5) * iw * .06, sw = iw * .3 / N;
+          for (let i = 0; i < N; i++) { const u = i / N, x = u * bx, top = by * u, bot = h - (h - by - bh) * u;
+            g.drawImage(im, pan + u * iw * .3, 0, sw, ih, x, top, bx / N + .7, bot - top);
+            g.drawImage(im, pan + iw * (.94 - .3 * (1 - u)) - sw + iw * .0, 0, sw, ih, w - x - bx / N - .7, top, bx / N + .7, bot - top); }
+          g.fillStyle = 'rgba(0,0,0,.30)'; g.beginPath(); g.moveTo(0, 0); g.lineTo(bx, by); g.lineTo(bx, by + bh); g.lineTo(0, h); g.fill(); g.beginPath(); g.moveTo(w, 0); g.lineTo(w - bx, by); g.lineTo(w - bx, by + bh); g.lineTo(w, h); g.fill();
+          g.drawImage(im, pan + iw * .3, 0, iw * .34, ih, bx, by, bw, bh); }
+        else { g.fillStyle = '#12203a'; g.fillRect(bx, by, bw, bh); }
+        g.fillStyle = '#07070b'; g.beginPath(); g.moveTo(0, 0); g.lineTo(w, 0); g.lineTo(w - bx, by); g.lineTo(bx, by); g.fill();                         // techo
+        const sg = g.createLinearGradient(0, by + bh, 0, h); sg.addColorStop(0, '#1b1c26'); sg.addColorStop(1, '#07070b'); g.fillStyle = sg;
+        g.beginPath(); g.moveTo(bx, by + bh); g.lineTo(w - bx, by + bh); g.lineTo(w, h); g.lineTo(0, h); g.fill();                                          // suelo
+        g.fillStyle = 'rgba(140,190,255,.10)'; g.beginPath(); g.moveTo(bx + 16, by + bh); g.lineTo(w - bx - 16, by + bh); g.lineTo(w - 44, h); g.lineTo(44, h); g.fill();
+        [[w * .30, 9, 26, h * .52, 18], [w * .5, 14, w / 2, by + bh / 2, 34], [w * .70, 9, w - 26, h * .52, 18]].forEach(([px, py, tx, ty, r], i) => {   // proyectores y sus haces
+          g.fillStyle = `rgba(190,215,255,${.07 + .03 * Math.sin(t * 2 + i * 2)})`; g.beginPath(); g.moveTo(px, py); g.lineTo(tx - (i === 1 ? r : 0), ty - (i === 1 ? 0 : r)); g.lineTo(tx + (i === 1 ? r : 0), ty + (i === 1 ? 0 : r)); g.fill();
+          g.fillStyle = '#c9ccd2'; g.fillRect(px - 6, py - 3, 12, 6); g.fillStyle = '#7fd8ff'; g.fillRect(px - 2, py + 2, 4, 2); });
+        g.strokeStyle = 'rgba(255,255,255,.28)'; g.lineWidth = 1; g.beginPath(); g.moveTo(bx, by); g.lineTo(bx, by + bh); g.moveTo(w - bx, by); g.lineTo(w - bx, by + bh); g.moveTo(0, 0); g.lineTo(bx, by); g.lineTo(w - bx, by); g.lineTo(w, 0); g.moveTo(0, h); g.lineTo(bx, by + bh); g.lineTo(w - bx, by + bh); g.lineTo(w, h); g.stroke();
+        g.fillStyle = '#000'; [[112, 122, 1], [150, 128, 1.15]].forEach(([x, y, k]) => { g.beginPath(); g.arc(x, y - 20 * k, 3.6 * k, 0, 6.3); g.fill(); g.fillRect(x - 3 * k, y - 16 * k, 6 * k, 16 * k); });
+        g.fillStyle = 'rgba(0,0,0,.55)'; g.fillRect(4, 4, 150, 15); g.fillStyle = '#fff'; g.font = '700 11px Doto, monospace'; g.textAlign = 'left'; g.fillText('SALA INMERSIVA · 3 PROY.', 8, 12); break; }
+    }
+    if (m.res) { g.fillStyle = 'rgba(0,0,0,.55)'; g.fillRect(w - 102, h - 20, 98, 16); g.fillStyle = '#00ff04'; g.font = '700 11px Doto, monospace'; g.textAlign = 'right'; g.fillText('3840×2160 60Hz', w - 8, h - 12); }
+  }
+  const nz = lienzo(64, 36);
+  function nieve(o, a) { const id = nz.createImageData(64, 36), d = id.data; for (let i = 0; i < d.length; i += 4) { const v = Math.random() * 255; d[i] = d[i + 1] = d[i + 2] = v; d[i + 3] = 255; } nz.putImageData(id, 0, 0); o.globalAlpha = Math.max(0, Math.min(1, a)); o.drawImage(nz.canvas, 0, 0, MW, MH); o.globalAlpha = 1; }
+  function glitch(o, A, B, k) {   // franjas desplazadas, separación de color y una línea de barrido
+    const n = 3 + Math.floor(k * 6);
+    for (let i = 0; i < n; i++) { const y = rnd(0, MH - 16), hh = rnd(3, 16), dx = rnd(-28, 28) * k; o.drawImage(Math.random() < .5 ? A : B, 0, y, MW, hh, dx, y, MW, hh); }
+    o.globalCompositeOperation = 'screen'; o.globalAlpha = .4 * k; o.fillStyle = '#f0f'; o.fillRect(0, rnd(0, MH), MW, rnd(2, 10)); o.fillStyle = '#0ff'; o.fillRect(0, rnd(0, MH), MW, rnd(2, 8));
+    o.globalAlpha = 1; o.globalCompositeOperation = 'source-over'; o.fillStyle = 'rgba(0,0,0,.55)'; o.fillRect(0, rnd(0, MH), MW, 2);
+  }
+  function drawMon(m, other, dt) {
+    m.t0 += dt; m.next -= dt; if (m.next <= 0 && !reduce) nextMode(m, other);
+    pintaModo(m); const o = m.out, w = MW, h = MH, src = m.g.canvas, old = m.old.canvas;
+    o.globalAlpha = 1; o.globalCompositeOperation = 'source-over';
+    if (m.tr && m.trT < 1) {
+      m.trT = Math.min(1, m.trT + dt / .75); const p = m.trT, e = p * p * (3 - 2 * p);
+      switch (m.tr) {
+        case 'fundido': o.drawImage(old, 0, 0); o.globalAlpha = e; o.drawImage(src, 0, 0); o.globalAlpha = 1; break;
+        case 'cortina': o.drawImage(old, 0, 0); if (e > 0) o.drawImage(src, 0, 0, Math.max(1, w * e), h, 0, 0, Math.max(1, w * e), h); o.fillStyle = '#fff'; o.fillRect(w * e - 1, 0, 2, h); break;
+        case 'empuje': o.drawImage(old, -w * e, 0); o.drawImage(src, w - w * e, 0); break;
+        case 'nieve': o.drawImage(p < .5 ? old : src, 0, 0); nieve(o, 1.5 * (1 - Math.abs(p - .5) * 2)); break;
+        default: o.drawImage(p < .45 ? old : src, 0, 0); glitch(o, old, src, 1 - Math.abs(p - .5) * 1.6);
+      }
+      if (m.trT >= 1) m.tr = null;
+    } else { o.drawImage(src, 0, 0); if (!reduce && Math.random() < dt * .2) m.gl = rnd(.1, .28); }
+    if (m.gl > 0) { m.gl -= dt; glitch(o, src, src, .6); }
+  }
+
+  /* ---------- SYSTEMS: el camino de la señal (micro, cámara y PC → procesador → altavoces, pantalla y videoconferencia) ---------- */
+  const TM = (g, px) => { g.font = `${px}px "Share Tech Mono", monospace`; };
+  const rr = (c, x, y, w, h, r) => { c.beginPath(); c.moveTo(x + r, y); c.arcTo(x + w, y, x + w, y + h, r); c.arcTo(x + w, y + h, x, y + h, r); c.arcTo(x, y + h, x, y, r); c.arcTo(x, y, x + w, y, r); c.closePath(); };
+  const sg = document.getElementById('mon-sys').getContext('2d'), ng = document.getElementById('mon-news').getContext('2d');
+  function drawSys(t) {
+    const c = sg, w = 128, h = 72; c.setTransform(2, 0, 0, 2, 0, 0); c.textBaseline = 'alphabetic'; c.fillStyle = '#04070c'; c.fillRect(0, 0, w, h);
+    const L = ['MIC', 'CAM', 'PC'], R = ['SPK', 'LED', 'VC'], bw = 22, bh = 12, xm = w / 2, ym = h / 2, y = i => 9 + i * ((h - 18 - bh) / 2);
+    c.lineWidth = 1; TM(c, 6.5); c.textAlign = 'center';
+    for (let i = 0; i < 3; i++) for (const s of [0, 1]) { const x = s ? w - 5 - bw : 5, xa = s ? x : x + bw, ya = y(i) + bh / 2, hx = Math.abs(xm - xa) - 12, len = hx + Math.abs(ya - ym);
+      c.strokeStyle = 'rgba(0,180,255,.35)'; c.beginPath(); c.moveTo(xa, ya); c.lineTo(xm + (s ? 12 : -12), ya); c.lineTo(xm + (s ? 12 : -12), ym); c.stroke();
+      const ph = (t * (.35 + i * .17 + s * .11) + i * .37 + s * .5) % 1, q = (s ? 1 - ph : ph) * len;   // cada línea lleva su paquete a su velocidad
+      const dx = q < hx ? xa + (s ? -q : q) : xm + (s ? 12 : -12), dy = q < hx ? ya : ya + (ym - ya) * ((q - hx) / Math.max(1, len - hx));
+      c.fillStyle = i === 1 ? '#00ff04' : '#7fd8ff'; c.beginPath(); c.arc(dx, dy, 1.7, 0, 7); c.fill();
+      c.fillStyle = '#0b1622'; rr(c, x, y(i), bw, bh, 2); c.fill(); c.strokeStyle = '#00b4ff'; c.stroke(); c.fillStyle = '#cfefff'; c.fillText((s ? R : L)[i], x + bw / 2, y(i) + 8.6); }
+    c.fillStyle = '#00b4ff'; rr(c, xm - 13, ym - 10, 26, 20, 3); c.fill(); c.fillStyle = '#04070c'; TM(c, 8); c.fillText('DSP', xm, ym + 3);
+    c.setTransform(1, 0, 0, 1, 0, 0);
+  }
+  /* ---------- ADPOSTER: displays de cartelería en vertical ---------- */
+  function drawNews(t) {   // ADPOSTER: tres displays en vertical cuyos carteles se van fundiendo, de uno en uno
+    const c = ng, w = 128, h = 72; c.setTransform(2, 0, 0, 2, 0, 0); c.fillStyle = '#0a0703'; c.fillRect(0, 0, w, h);
+    const P = [['#ffb000', '#ff3d00'], ['#00b4ff', '#3a2bd6'], ['#00ff04', '#007a5a'], ['#e100ff', '#5a0a8a'], ['#d4ff00', '#3f8f00'], ['#ff5a8a', '#7a0a3a']], pw = 30, ph = 54, y = 9;
+    const cartel = (x, k, a) => { const [c1, c2] = P[((k % 6) + 6) % 6], g = c.createLinearGradient(x, y, x + pw, y + ph); g.addColorStop(0, c1); g.addColorStop(1, c2); c.globalAlpha = a; c.fillStyle = g; c.fillRect(x, y, pw, ph);
+      c.fillStyle = 'rgba(255,255,255,.85)'; c.beginPath(); k % 3 === 0 ? c.arc(x + pw / 2, y + 20, 8, 0, 6.283) : k % 3 === 1 ? (c.moveTo(x + 6, y + 28), c.lineTo(x + pw / 2, y + 9), c.lineTo(x + pw - 6, y + 28)) : c.rect(x + 7, y + 10, pw - 14, 18); c.fill();
+      c.fillStyle = 'rgba(0,0,0,.55)'; c.fillRect(x + 4, y + 35, pw - 8, 4); c.fillRect(x + 4, y + 42, pw - 14, 2.5); c.fillRect(x + 4, y + 46.5, pw - 11, 2.5); c.globalAlpha = 1; };
+    for (let i = 0; i < 3; i++) { const x = 11 + i * 38, f = t * .32 + i * .37, k = Math.floor(f), fr = f - k, e = fr < .72 ? 0 : (fr - .72) / .28;
+      c.fillStyle = '#17120a'; rr(c, x - 2.5, y - 2.5, pw + 5, ph + 5, 2.5); c.fill(); cartel(x, k * 3 + i, 1); if (e > 0) cartel(x, (k + 1) * 3 + i, e * e * (3 - 2 * e));
+      c.strokeStyle = 'rgba(255,176,0,.5)'; c.lineWidth = .7; rr(c, x - 2.5, y - 2.5, pw + 5, ph + 5, 2.5); c.stroke(); c.fillStyle = '#2a2318'; c.fillRect(x + pw / 2 - 1.5, y + ph + 2.5, 3, 4); c.fillRect(x + pw / 2 - 7, y + ph + 6, 14, 1.6); }
+    c.setTransform(1, 0, 0, 1, 0, 0);
+  }
+
+  /* ---------- VJSHOW: recreación de una mezcla (fondo + figuras + objetos + capa de estilo) ---------- */
+  const vjG = [1, 2, 4, 5, 6, 7].map(i => img(`assets/rack/vj-gente${i}.webp`)), vjO = [1, 2, 3, 4].map(i => img(`assets/rack/vj-objeto${i}.webp`));
+  const vg = document.getElementById('mon-vj').getContext('2d');
+  const vj = { a: 0, b: 1, mix: 0, t: 0, fig: 0, figT: 0, parts: [] };
+  function drawVJ(dt) {
+    const w = 288, h = 162; vj.t += dt; vj.mix += dt / 6;
+    if (vj.mix >= 1) { vj.a = vj.b; do vj.b = Math.floor(Math.random() * 10); while (vj.b === vj.a); vj.mix = 0; }
+    const z = 1.05 + Math.sin(vj.t * .3) * .04;
+    const draw = (im, al) => { if (im.complete) { vg.globalAlpha = al; vg.drawImage(im, -(z - 1) * w / 2, -(z - 1) * h / 2, w * z, h * z); } };
+    vg.globalCompositeOperation = 'source-over'; vg.fillStyle = '#000'; vg.fillRect(0, 0, w, h);
+    draw(vjF[vj.a], 1); draw(vjF[vj.b], Math.min(1, vj.mix * 3) * (vj.mix > .66 ? 1 : 0) || 0); vg.globalAlpha = 1;
+    // capa de estilo (shader de color en movimiento)
+    vg.globalCompositeOperation = 'overlay';
+    const gr = vg.createLinearGradient(0, 0, w, h); const hh = (vj.t * 40) % 360;
+    gr.addColorStop(0, `hsla(${hh},100%,55%,.55)`); gr.addColorStop(.5, `hsla(${(hh + 120) % 360},100%,50%,.4)`); gr.addColorStop(1, `hsla(${(hh + 240) % 360},100%,55%,.55)`);
+    vg.fillStyle = gr; vg.fillRect(0, 0, w, h);
+    // figura que baila al ritmo
+    vg.globalCompositeOperation = 'source-over';
+    vj.figT += dt; if (vj.figT > 4) { vj.figT = 0; vj.fig = (vj.fig + 1) % vjG.length; }
+    const f = vjG[vj.fig]; if (f.complete) { const s = 92 + beat * 8, bob = Math.abs(Math.sin(vj.t * 6)) * 6; vg.drawImage(f, w / 2 - s * .37, h - s - 2 + bob * -1, s * .75, s); }
+    // objetos que saltan con cada golpe
+    if (beat > .95) for (let k = 0; k < 2; k++) vj.parts.push({ x: rnd(20, w - 20), y: rnd(20, h - 40), s: rnd(18, 34), life: 1, o: pick(vjO), r: rnd(-1, 1) });
+    vj.parts = vj.parts.filter(p => (p.life -= dt * .9) > 0);
+    vj.parts.forEach(p => { if (p.o.complete) { vg.globalAlpha = p.life; vg.save(); vg.translate(p.x, p.y); vg.rotate(p.r * (1 - p.life)); vg.drawImage(p.o, -p.s / 2, -p.s / 2, p.s, p.s); vg.restore(); } });
+    vg.globalAlpha = 1;
+    if (beat > .9) { vg.fillStyle = 'rgba(255,255,255,.12)'; vg.fillRect(0, 0, w, h); }
+    beat = Math.max(0, beat - dt * 3);
+  }
+
+  /* ---------- MSGAME: cartuchos de juego de VJSHOW ---------- */
+  const GAMES = [
+    ['hit_aliens', 'hit'], ['shoot_galaxy', 'shoot'], ['racer_runner', 'racer'], ['hit_disco', 'hit'],
+    ['shoot_western', 'shoot'], ['racer_dirty', 'racer'], ['hit_sports', 'hit'], ['shoot_zombieland', 'shoot'], ['retrogaming', 'retro']
+  ].map(([f, k]) => ({ im: img(`assets/rack/game-${f}.webp`), k, name: f.split('_').pop().toUpperCase() }));
+  const gg = document.getElementById('mon-game').getContext('2d');
+  const gm = { i: 0, t: 0, score: 0, cx: 140, cy: 80, tx: 140, ty: 80, targets: [], boom: [] };
+  function drawGame(dt) {
+    const w = 288, h = 162; gm.t += dt;
+    if (gm.t > 6) { gm.t = 0; gm.i = (gm.i + 1) % GAMES.length; gm.targets = []; gm.score = 0; }
+    const G = GAMES[gm.i];
+    if (G.im.complete) {
+      if (G.k === 'racer') { const o = (gm.t * 160) % w; gg.drawImage(G.im, -o, 0, w, h); gg.drawImage(G.im, w - o, 0, w, h); }
+      else gg.drawImage(G.im, 0, 0, w, h);
+    } else { gg.fillStyle = '#000'; gg.fillRect(0, 0, w, h); }
+    if (gm.t < .9) { gg.fillStyle = 'rgba(0,0,0,.55)'; gg.fillRect(0, 0, w, h); gg.fillStyle = '#ffd400'; gg.font = '900 22px Doto, monospace'; gg.textAlign = 'center'; gg.textBaseline = 'middle'; gg.fillText(G.k === 'retro' ? 'RETRO' : G.k.toUpperCase(), w / 2, h / 2 - 10); gg.fillStyle = '#fff'; gg.font = '700 12px Doto, monospace'; gg.fillText(G.name, w / 2, h / 2 + 14); return; }
+    if (G.k === 'racer') {   // coche del jugador
+      const x = w / 2 + Math.sin(gm.t * 2.2) * 50; gg.fillStyle = '#e100ff'; gg.fillRect(x - 12, h - 34, 24, 16); gg.fillStyle = '#111'; gg.fillRect(x - 14, h - 22, 6, 8); gg.fillRect(x + 8, h - 22, 6, 8);
+      gm.score += dt * 120;
+    } else {                 // diana / dianas que aparecen y el punto de mira que dispara
+      if (gm.targets.length < 2 && Math.random() < .04) gm.targets.push({ x: rnd(30, w - 30), y: rnd(25, h - 35), r: 0 });
+      gm.targets.forEach(tg => { tg.r = Math.min(13, tg.r + dt * 40); gg.lineWidth = 3; gg.strokeStyle = '#ff2050'; gg.beginPath(); gg.arc(tg.x, tg.y, tg.r, 0, 6.3); gg.stroke(); gg.fillStyle = '#fff'; gg.beginPath(); gg.arc(tg.x, tg.y, tg.r * .35, 0, 6.3); gg.fill(); });
+      const tg = gm.targets[0]; if (tg) { gm.tx = tg.x; gm.ty = tg.y; }
+      gm.cx += (gm.tx - gm.cx) * Math.min(1, dt * 4); gm.cy += (gm.ty - gm.cy) * Math.min(1, dt * 4);
+      if (tg && Math.hypot(gm.cx - tg.x, gm.cy - tg.y) < 3 && tg.r >= 13) { gm.boom.push({ x: tg.x, y: tg.y, l: 1 }); gm.targets.shift(); gm.score += 100; }
+      gg.strokeStyle = '#00ff04'; gg.lineWidth = 2; gg.beginPath(); gg.arc(gm.cx, gm.cy, 9, 0, 6.3); gg.moveTo(gm.cx - 14, gm.cy); gg.lineTo(gm.cx + 14, gm.cy); gg.moveTo(gm.cx, gm.cy - 14); gg.lineTo(gm.cx, gm.cy + 14); gg.stroke();
+    }
+    gm.boom = gm.boom.filter(b => (b.l -= dt * 2) > 0);
+    gm.boom.forEach(b => { if (vjO[0].complete) { const s = 40 * (1.4 - b.l); gg.globalAlpha = b.l; gg.drawImage(vjO[0], b.x - s / 2, b.y - s / 2, s, s); gg.globalAlpha = 1; } });
+    gg.fillStyle = 'rgba(0,0,0,.5)'; gg.fillRect(0, 0, w, 16); gg.fillStyle = '#00ff04'; gg.font = '700 11px Doto, monospace'; gg.textAlign = 'left'; gg.textBaseline = 'middle';
+    gg.fillText('SCORE ' + String(Math.floor(gm.score)).padStart(5, '0'), 6, 9); gg.textAlign = 'right'; gg.fillText('P1', w - 6, 9);
+  }
+
+  let lt = performance.now(), tt = 0;
+  (function loop(now) {
+    const dt = Math.min(.05, (now - lt) / 1000); lt = now;
+    tt += dt; drawMon(monA, monB, dt); drawMon(monB, monA, dt); drawSys(tt); drawNews(tt); drawVJ(dt); drawGame(dt);
+    if (!reduce) requestAnimationFrame(loop);
+  })(lt);
+
+  /* ===================================================================
+     AUDIO: música y tic del contador
+     Los navegadores no dejan sonar nada hasta que el visitante interactúa:
+     se intenta al cargar y, si se bloquea, arranca con el primer toque/clic/tecla.
+     =================================================================== */
+  const music = document.getElementById('bg-music'), btn = document.getElementById('audio-toggle'), lbl = document.getElementById('audio-label');
+  let userOff = false, actx = null, audioOn = false;
+  const setUI = on => { audioOn = on; btn.classList.toggle('playing', on); btn.setAttribute('aria-pressed', on); lbl.textContent = on ? 'AUDIO ON' : 'AUDIO OFF'; };
+  const fadeIn = () => { music.volume = 0; let v = 0; const f = setInterval(() => { v += .02; music.volume = Math.min(v, .35); if (v >= .35) clearInterval(f); }, 80); };
+  const play = () => { if (!music.getAttribute('src')) music.src = music.dataset.src; return music.play().then(() => { fadeIn(); try { actx = actx || new (window.AudioContext || window.webkitAudioContext)(); actx.resume(); } catch (e) {} return true; }).catch(() => { setUI(false); return false; }); };   // v1.1 · el mp3 (5,4 MB) se pide solo al sonar: con preload="none" un intento bloqueado no descarga nada
+  music.volume = 0; play();
+  // «AUDIO ON» solo cuando la música avanza de verdad (se comprueba cada 0,5 s)
+  let lastT = -1;
+  setInterval(() => { const t = music.currentTime, avanza = !music.paused && music.readyState >= 3 && t !== lastT; lastT = t; if (avanza !== audioOn) setUI(avanza); }, 500);
+  ['pause', 'ended', 'emptied', 'error'].forEach(ev => music.addEventListener(ev, () => setUI(false)));
+  const evs = ['pointerdown', 'touchstart', 'keydown', 'click'];
+  const off = () => evs.forEach(ev => removeEventListener(ev, unlock, true));
+  function unlock(e) { if (userOff || !music.paused) return off(); if (e && e.target && e.target.closest && e.target.closest('#audio-toggle')) return; play().then(ok => { if (ok) off(); }); }
+  evs.forEach(ev => addEventListener(ev, unlock, { capture: true, passive: true }));
+  btn.addEventListener('click', e => { e.stopPropagation(); if (music.paused) { userOff = false; play(); } else { userOff = true; music.pause(); setUI(false); } });
+  // al abrir una app, la música de la landing se retira para no pisar la suya; vuelve sola al regresar a esta pestaña
+  let porApp = false;
+  document.querySelectorAll('.unit').forEach(u => u.addEventListener('click', e => { if (e.defaultPrevented || u.classList.contains('off') || music.paused) return; porApp = true; music.pause(); setUI(false); }));
+  document.addEventListener('visibilitychange', () => { if (!document.hidden && porApp) { porApp = false; if (!userOff) play(); } });
+  // tic suave de relé, a volumen muy bajo, solo con el audio activado
+  function tick() {
+    if (!audioOn || !actx || actx.state !== 'running') return;
+    const t0 = actx.currentTime, len = .03;
+    const buf = actx.createBuffer(1, Math.floor(actx.sampleRate * len), actx.sampleRate), d = buf.getChannelData(0);
+    for (let i = 0; i < d.length; i++) d[i] = (Math.random() * 2 - 1) * Math.pow(1 - i / d.length, 6);
+    const src = actx.createBufferSource(); src.buffer = buf;
+    const bp = actx.createBiquadFilter(); bp.type = 'bandpass'; bp.frequency.value = 2600; bp.Q.value = 3.5;
+    const gn = actx.createGain(); gn.gain.setValueAtTime(.05, t0); gn.gain.exponentialRampToValueAtTime(.0005, t0 + len);
+    src.connect(bp).connect(gn).connect(actx.destination); src.start(t0);
+  }
+
+  /* ---------- Textos: alternan el idioma del visitante (español o catalán) con el inglés; cada idioma se ve 8 s y cambia con un fundido suave, párrafo a párrafo.
+     v1.1 · si el visitante elige idioma (selector o ?lang=), los rótulos se quedan fijos en ese idioma ---------- */
+  const bil = [...document.querySelectorAll('[data-es]')], VER = 8000, FUNDE = 900;
+  const base = () => avLang() === 'ca' ? 'ca' : 'es';
+  let lang = base(); bil.forEach((el, i) => el.classList.add('fx' + (i % 4)));
+  setInterval(() => { if (avElegido) return; lang = lang === 'en' ? base() : 'en'; const L = lang;
+    bil.forEach((el, i) => setTimeout(() => { el.classList.add('lo'); setTimeout(() => { el.innerHTML = el.dataset[avElegido || L]; el.classList.remove('lo'); }, FUNDE + 60); }, i * 170)); }, VER + FUNDE * 2);
+
+  /* ===================================================================
+     CUENTA ATRÁS
+     =================================================================== */
+  const target = new Date('2027-05-07T00:00:00+02:00').getTime();   // v1.1 · hora de Madrid (CEST), la misma en cualquier huso
+  const pad = (n, l = 2) => String(n).padStart(l, '0');
+  let lastS = -1;
+  const upd = () => { const d = Math.max(0, target - Date.now());
+    const s = Math.floor(d % 6e4 / 1e3);
+    const setN = (id, v) => { const el = document.getElementById(id); if (el.textContent !== v) { el.textContent = v; el.dataset.v = v; } };
+    setN('fc-d', pad(Math.floor(d / 864e5), 3)); setN('fc-h', pad(Math.floor(d % 864e5 / 36e5))); setN('fc-m', pad(Math.floor(d % 36e5 / 6e4))); setN('fc-s', pad(s));
+    if (s !== lastS) { if (lastS !== -1) tick(); lastS = s; } };
+  upd(); setInterval(upd, 200);
+
+  /* ===================================================================
+     PULSACIÓN LARGA (4 s) EN EL PIE
+     =================================================================== */
+  const ADMIN_URL = 'https://script.google.com/macros/s/AKfycbwkc12y4LODbFe-kQidnR2MbbA6cbW1WbhU3UiqmDmshx-ncAdGYrFRy8PNjm9Wg6Mx3w/exec';
+  const BETA_REPO = 'mediaservi/AVHUB', BETA_RUTA = 'mockup/index.html';
+  const ultimaBetaUrl = 'https://raw.githack.com/' + BETA_REPO + '/beta/' + BETA_RUTA;
+  function pulsacionLarga(el, ms, accion) {
+    /* Mantener pulsado 4 s y soltar. Al cumplirse los 4 s el texto se ilumina en verde: ya se puede soltar.
+       Ratón: se abre en el «click» (gesto nuevo; los navegadores bloquean ventanas abiertas segundos después de pulsar),
+       capturando el puntero para que soltar fuera del texto también cuente. Táctil: se abre al levantar el dedo. */
+    let t1 = 0, tipo = '', listo = false, tmr = 0;
+    const color0 = el.style.color, sombra0 = el.style.textShadow;
+    const luz = on => { el.style.color = on ? '#00ff04' : color0; el.style.textShadow = on ? '0 0 8px #00ff04' : sombra0; };
+    const reset = () => { t1 = 0; clearTimeout(tmr); luz(false); };
+    el.addEventListener('pointerdown', e => {
+      if (e.button > 0) return;
+      t1 = Date.now(); tipo = e.pointerType; listo = false; clearTimeout(tmr);
+      try { el.setPointerCapture(e.pointerId); } catch (_) {}
+      tmr = setTimeout(() => luz(true), ms);
+    });
+    el.addEventListener('pointerup', () => {
+      listo = !!t1 && Date.now() - t1 >= ms; reset();
+      if (listo && tipo !== 'mouse') { listo = false; accion(); }
+    });
+    window.addEventListener('click', () => { if (listo) { listo = false; accion(); } }, true);
+    el.addEventListener('pointercancel', () => { reset(); listo = false; });
+    el.addEventListener('contextmenu', e => e.preventDefault());
+  }
+  pulsacionLarga(document.getElementById('acc-admin'), 4000, () => window.open(ADMIN_URL, '_blank', 'noopener'));
+  pulsacionLarga(document.getElementById('acc-beta'), 4000, () => window.open(ultimaBetaUrl || ('https://github.com/' + BETA_REPO + '/branches'), '_blank', 'noopener'));
+})();
+</script>
+<script>/* contador de visitas anónimo y sin cookies (campañas): manda la página, utm_source/utm_campaign/utm_content y el dominio de procedencia
+   al servidor. Sin identificadores, sin cookies (credentials: 'omit') y sin guardar nada en el navegador.
+   Desactivado mientras MS_STATS_URL esté vacío; respeta «Do Not Track» y «Global Privacy Control». Detalle en PRIVACY.md */
+window.MS_STATS_URL = window.MS_STATS_URL || 'https://script.google.com/macros/s/AKfycbwkc12y4LODbFe-kQidnR2MbbA6cbW1WbhU3UiqmDmshx-ncAdGYrFRy8PNjm9Wg6Mx3w/exec';   // solo se guardan recuentos por día
+(function () { var u = window.MS_STATS_URL; if (!u || navigator.globalPrivacyControl || navigator.doNotTrack === '1') return;
+  try { var q = new URLSearchParams(location.search), g = function (k) { return (q.get(k) || '').slice(0, 80); }, r = '';
+    try { r = document.referrer ? new URL(document.referrer).hostname : ''; } catch (e) {} if (r === location.hostname) r = '';
+    var d = JSON.stringify({ t: 'stats', s: location.hostname, p: location.pathname, us: g('utm_source'), uc: g('utm_campaign'), ut: g('utm_content'), r: r });
+    if (window.fetch) fetch(u, { method: 'POST', mode: 'no-cors', credentials: 'omit', keepalive: true, headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: d }).catch(function () {});
+    else if (navigator.sendBeacon) navigator.sendBeacon(u, new Blob([d], { type: 'text/plain;charset=utf-8' }));
+  } catch (e) {} })();
+</script>
+</body>
+</html>
