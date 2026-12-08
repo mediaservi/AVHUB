@@ -1,5 +1,8 @@
 # AVHUB · historial de cambios
 
+## v1.3
+- Botón de fallos con número de un solo uso para los topes contra abusos.
+
 ## v1.2
 - Textos del repositorio más breves; retirados documentos de trabajo.
 

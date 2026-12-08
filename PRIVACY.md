@@ -15,7 +15,7 @@ El autor del proyecto: mediaservi.com, proyecto personal de un desarrollador par
 
 ## Avisos de fallo
 
-Si usas el botón rojo, se envía: tu descripción, el correo que indiques (opcional), las capturas que adjuntes, la dirección de la página, el tamaño de la pantalla y el tipo de navegador.
+Si usas el botón rojo, se envía: tu descripción, el correo que indiques (opcional), las capturas que adjuntes, la dirección de la página, el tamaño de la pantalla, el tipo de navegador y un número al azar de un solo uso, que cambia en cada visita y no se guarda (contra abusos del botón).
 
 - **Para qué:** entender y corregir el fallo y, si dejas un correo, responderte.
 - **Base jurídica:** tu consentimiento al enviarlo (art. 6.1.a del RGPD).
