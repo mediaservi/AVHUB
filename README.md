@@ -2,7 +2,7 @@
 
 Portada de las herramientas gratuitas para profesionales del audiovisual de mediaservi.com: TOOLS FOR AV PEOPLE.
 
-**Web:** https://avhub.mediaservi.com · **Versión actual:** v1.3 · **Licencia:** [GPL-3.0](LICENSE)
+**Web:** https://avhub.mediaservi.com · **Versión actual:** v1.4 · **Licencia:** [GPL-3.0](LICENSE)
 
 ## Funciones
 - Rack con las apps de la familia (SCREENS, SYSTEMS, ADPOSTER, VJSHOW y MSGAME), cada una con su logo, su explicación y su botón de encendido.
@@ -11,8 +11,8 @@ Portada de las herramientas gratuitas para profesionales del audiovisual de medi
 - Contador de visitas anónimo y sin cookies (ver [PRIVACY.md](PRIVACY.md)).
 - Instalable y con copia sin conexión (PWA) · español, inglés y catalán.
 
-## Cambios de la versión actual (v1.3)
-- El botón de avisar de un fallo manda un número al azar de un solo uso (`v`), que cambia en cada visita y no se guarda, para que los topes contra abusos del servidor no frenen a los demás usuarios.
+## Cambios de la versión actual (v1.4)
+- Página `/que-es.html` con el texto de la herramienta para buscadores, enlazada desde la ventana de información; entrada nueva en `sitemap.xml`.
 
 Versiones anteriores: [`CHANGELOG.md`](CHANGELOG.md).
 

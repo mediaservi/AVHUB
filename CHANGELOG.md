@@ -1,5 +1,8 @@
 # AVHUB · historial de cambios
 
+## v1.4
+- Página `/que-es.html` con el texto de la herramienta para buscadores, enlazada desde la ventana de información; entrada nueva en `sitemap.xml`.
+
 ## v1.3
 - Botón de fallos con número de un solo uso para los topes contra abusos.
 
